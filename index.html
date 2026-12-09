@@ -1,0 +1,2922 @@
+<!DOCTYPE html>
+<html lang="es"><head><script data-bard-client-injected="true">(function(firebaseConfig, initialAuthToken, appId) {
+        window.__firebase_config = firebaseConfig;
+        window.__initial_auth_token = initialAuthToken;
+        window.__app_id = appId;
+            })("\n{\n  \"apiKey\": \"AIzaSyCqyCcs2R2e7AegGjvFAwG98wlamtbHvZY\",\n  \"authDomain\": \"bard-frontend.firebaseapp.com\",\n  \"projectId\": \"bard-frontend\",\n  \"storageBucket\": \"bard-frontend.firebasestorage.app\",\n  \"messagingSenderId\": \"175205271074\",\n  \"appId\": \"1:175205271074:web:2b7bd4d34d33bf38e6ec7b\"\n}\n","eyJhbGciOiJSUzI1NiIsImtpZCI6ImU1MzJlZTE3NDhmMzVlYzA5NDhjNzI4ODgzMWYwYjZmZTU3OThhZWIiLCJ0eXAiOiJKV1QifQ.eyJzdWIiOiJmaXJlYmFzZS1hZG1pbnNkay1mYnN2Y0BiYXJkLWZyb250ZW5kLmlhbS5nc2VydmljZWFjY291bnQuY29tIiwiYXVkIjoiaHR0cHM6Ly9pZGVudGl0eXRvb2xraXQuZ29vZ2xlYXBpcy5jb20vZ29vZ2xlLmlkZW50aXR5LmlkZW50aXR5dG9vbGtpdC52MS5JZGVudGl0eVRvb2xraXQiLCJ1aWQiOiIxMzE4NzY3MjQ3NzQwNzMyNzcxOCIsImlzcyI6ImZpcmViYXNlLWFkbWluc2RrLWZic3ZjQGJhcmQtZnJvbnRlbmQuaWFtLmdzZXJ2aWNlYWNjb3VudC5jb20iLCJjbGFpbXMiOnsiYXBwSWQiOiJjXzc5OGE3ZGMxNDc5ODM1YWFfY2hzX2NsZWFyaW5nX2Rhc2hib2FyZC5odG1sLTUwNCJ9LCJleHAiOjE3OTY3ODQzNTEsImlhdCI6MTc5Njc4MDc1MSwiYWxnIjoiUlMyNTYifQ.NuQdIF2HM4z0uEnUQMTbUWJUlS0FHlWaUKWn33YRlAWVtcAeelHf1kG5s52owjvWXIcN1x6QdRiIDBZMMiR5sJoiuk71EUiB1_AIlkqnwqSQ0lI0UGZj7G9mL_erv7HA3diFYlOzwdRQAYkBJ1B21Ksf9ugaORxjsWIyUeMqI2548TvnQVZkOipLOsC0ItdBVs661Mn6GS9amesJrcUg3j-nB_zpy54Oeih-V-kTTGgwSjhI9Yso5MTahX1yKrN2q0qAGeb4BdEpM9BRYzjg9OLXurZsp4D8x3ybVJHAD9uoCFIAlfA15bQFZNiovZHvxULaGU7Bsgb__kfOg_wmWw","c_798a7dc1479835aa_chs_clearing_dashboard.html-504")</script><script data-bard-client-injected="true">
+  document.addEventListener('input', (event) => {
+    if (event.target && (event.target.isContentEditable || event.target.hasAttribute('contenteditable'))) {
+      const clonedDoc = document.cloneNode(true);
+      const injectedScripts = clonedDoc.querySelectorAll('[data-bard-client-injected="true"]');
+      injectedScripts.forEach(el => el.remove());
+      window.parent.postMessage({
+        type: 'inlineEdit',
+        html: '<!DOCTYPE html>\n' + clonedDoc.documentElement.outerHTML
+      }, '*');
+    }
+  });
+</script><script data-bard-client-injected="true">(function(){'use strict';window.addEventListener("message",a=>{a.data&&a.data.type==="SUPPLEMENTAL_DATA_UPDATE"&&window.dispatchEvent(new CustomEvent("supplementaldataupdate",{detail:a.data.data}))});}).call(this);
+</script><script data-bard-client-injected="true">(function(){'use strict';var k=typeof Object.defineProperties=="function"?Object.defineProperty:function(a,b,d){if(a==Array.prototype||a==Object.prototype)return a;a[b]=d.value;return a};function m(a){a=["object"==typeof globalThis&&globalThis,a,"object"==typeof window&&window,"object"==typeof self&&self,"object"==typeof global&&global];for(var b=0;b<a.length;++b){var d=a[b];if(d&&d.Math==Math)return d}throw Error("Cannot find global object");}var q=m(this);
+function r(a,b){if(b)a:{var d=q;a=a.split(".");for(var c=0;c<a.length-1;c++){var e=a[c];if(!(e in d))break a;d=d[e]}a=a[a.length-1];c=d[a];b=b(c);b!=c&&b!=null&&k(d,a,{configurable:!0,writable:!0,value:b})}}function t(a){function b(c){return a.next(c)}function d(c){return a.throw(c)}return new Promise(function(c,e){function f(g){g.done?c(g.value):Promise.resolve(g.value).then(b,d).then(f,e)}f(a.next())})}function u(a){return t(a())}
+r("Object.values",function(a){return a?a:function(b){var d=[],c;for(c in b)Object.prototype.hasOwnProperty.call(b,c)&&d.push(b[c]);return d}});r("Array.prototype.includes",function(a){return a?a:function(b,d){var c=this;c instanceof String&&(c=String(c));var e=c.length;d=d||0;for(d<0&&(d=Math.max(d+e,0));d<e;d++){var f=c[d];if(f===b||Object.is(f,b))return!0}return!1}});/*
+
+ MIT License
+
+ Copyright (c) 2017-2023 W.Y.
+
+ Permission is hereby granted, free of charge, to any person obtaining a copy
+ of this software and associated documentation files (the "Software"), to deal
+ in the Software without restriction, including without limitation the rights
+ to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+ copies of the Software, and to permit persons to whom the Software is
+ furnished to do so, subject to the following conditions:
+
+ The above copyright notice and this permission notice shall be included in
+ all copies or substantial portions of the Software.
+
+ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+ IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+ FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+ SOFTWARE.
+
+*/
+function v(a,b){var d=a.style;b.backgroundColor&&(d.backgroundColor=b.backgroundColor);b.width&&(d.width=`${b.width}px`);b.height&&(d.height=`${b.height}px`);var c=b.style;c!=null&&Object.keys(c).forEach(e=>{d[e]=c[e]})};var aa=(()=>{var a=0;return()=>{a+=1;return`u${`0000${(Math.random()*1679616<<0).toString(36)}`.slice(-4)}${a}`}})();function w(a){var b=[];for(let d=0,c=a.length;d<c;d++)b.push(a[d]);return b}let y=null;function z(a={}){return y?y:a.u?y=a.u:y=w(window.getComputedStyle(document.documentElement))}function A(a,b){return(a=(a.ownerDocument.defaultView||window).getComputedStyle(a).getPropertyValue(b))?parseFloat(a.replace("px","")):0}
+function B(a,b={}){var d;if(!(d=b.width)){d=A(a,"border-left-width");var c=A(a,"border-right-width");d=a.clientWidth+d+c}(b=b.height)||(b=A(a,"border-top-width"),c=A(a,"border-bottom-width"),b=a.clientHeight+b+c);return{width:d,height:b}}function C(a){return new Promise((b,d)=>{var c=new Image;c.onload=()=>{c.decode().then(()=>{requestAnimationFrame(()=>b(c))})};c.onerror=d;c.crossOrigin="anonymous";c.decoding="async";c.src=a})}
+function ba(a){return u(function*(){return Promise.resolve().then(()=>(new XMLSerializer).serializeToString(a)).then(encodeURIComponent).then(b=>`data:image/svg+xml;charset=utf-8,${b}`)})}
+function ca(a,b,d){return u(function*(){var c=document.createElementNS("http://www.w3.org/2000/svg","svg"),e=document.createElementNS("http://www.w3.org/2000/svg","foreignObject");c.setAttribute("width",`${b}`);c.setAttribute("height",`${d}`);c.setAttribute("viewBox",`0 0 ${b} ${d}`);e.setAttribute("width","100%");e.setAttribute("height","100%");e.setAttribute("x","0");e.setAttribute("y","0");e.setAttribute("externalResourcesRequired","true");c.appendChild(e);e.appendChild(a);return ba(c)})}
+var D=(a,b)=>{if(a instanceof b)return!0;a=Object.getPrototypeOf(a);return a===null?!1:a.constructor.name===b.name||D(a,b)};function da(a,b){return z(b).map(d=>{var c=a.getPropertyValue(d),e=a.getPropertyPriority(d);return`${d}: ${c}${e?" !important":""};`}).join(" ")}
+function E(a,b,d,c){a=window.getComputedStyle(a,d);var e=a.getPropertyValue("content");if(e!==""&&e!=="none"){var f=aa();try{b.className=`${b.className} ${f}`}catch(h){return}e=document.createElement("style");var g=e.appendChild;d=`.${f}:${d}`;a.cssText?(c=a.getPropertyValue("content"),c=`${a.cssText} content: '${c.replace(/'|"/g,"")}';`):c=da(a,c);g.call(e,document.createTextNode(`${d}{${c}}`));b.appendChild(e)}};function F(a){return a.search(/^(data:)/)!==-1}function G(a,b,d){return u(function*(){var c=yield fetch(a,b);if(c.status===404)throw Error(`Resource "${c.url}" not found`);var e=yield c.blob();return new Promise((f,g)=>{var h=new FileReader;h.onerror=g;h.onloadend=()=>{try{f(d({v:c,result:h.result}))}catch(l){g(l)}};h.readAsDataURL(e)})})}const H={};function ea(a,b,d){var c=a.replace(/\?.*/,"");d&&(c=a);/ttf|otf|eot|woff2?/i.test(c)&&(c=c.replace(/.*\//,""));return b?`[${b}]${c}`:c}
+function I(a,b,d){return u(function*(){var c=ea(a,b,d.F);if(H[c]!=null)return H[c];d.B&&(a+=(/\?/.test(a)?"&":"?")+(new Date).getTime());try{let f=yield G(a,d.l,({v:g,result:h})=>{b||(b=g.headers.get("Content-Type")||"");return h.split(/,/)[1]});var e=`data:${b};base64,${f}`}catch(f){e=d.o||""}return H[c]=e})};const J={R:"application/font-woff",S:"application/font-woff",O:"application/font-truetype",C:"application/vnd.ms-fontobject",J:"image/png",H:"image/jpeg",G:"image/jpeg",D:"image/gif",N:"image/tiff",M:"image/svg+xml",P:"image/webp"};function K(a){return(a=/\.([^./]*?)$/g.exec(a))?a[1]:""};function fa(a){return u(function*(){var b=a.toDataURL();return b==="data:,"?a.cloneNode(!1):C(b)})}function ha(a,b){return u(function*(){if(a.currentSrc){var d=document.createElement("canvas");let c=d.getContext("2d");d.width=a.clientWidth;d.height=a.clientHeight;c==null||c.drawImage(a,0,0,d.width,d.height);d=d.toDataURL();return C(d)}d=a.poster;d=yield I(d,J[K(d).toLowerCase()]||"",b);return C(d)})}
+function ia(a,b){return u(function*(){try{let d;if(a==null?0:(d=a.contentDocument)==null?0:d.body)return yield L(a.contentDocument.body,b,!0)}catch(d){}return a.cloneNode(!1)})}function ja(a,b){return u(function*(){return D(a,HTMLCanvasElement)?fa(a):D(a,HTMLVideoElement)?ha(a,b):D(a,HTMLIFrameElement)?ia(a,b):a.cloneNode(a.tagName!=null&&a.tagName.toUpperCase()==="SVG")})}
+function ka(a,b,d){return u(function*(){if(b.tagName!=null&&b.tagName.toUpperCase()==="SVG")return b;var c=[];if(a.tagName!=null&&a.tagName.toUpperCase()==="SLOT"&&a.assignedNodes)c=w(a.assignedNodes());else{let e;if(D(a,HTMLIFrameElement)&&((e=a.contentDocument)==null?0:e.body))c=w(a.contentDocument.body.childNodes);else{let f;c=w(((f=a.shadowRoot)!=null?f:a).childNodes)}}if(c.length===0||D(a,HTMLVideoElement))return b;yield c.reduce((e,f)=>e.then(()=>L(f,d)).then(g=>{g&&b.appendChild(g)}),Promise.resolve());
+return b})}function la(a,b,d){var c=b.style;if(c){var e=window.getComputedStyle(a);e.cssText?(c.cssText=e.cssText,c.transformOrigin=e.transformOrigin):z(d).forEach(f=>{var g=e.getPropertyValue(f);f==="font-size"&&g.endsWith("px")&&(g=`${Math.floor(parseFloat(g.substring(0,g.length-2)))-.1}px`);D(a,HTMLIFrameElement)&&f==="display"&&g==="inline"&&(g="block");f==="d"&&b.getAttribute("d")&&(g=`path(${b.getAttribute("d")})`);c.setProperty(f,g,e.getPropertyPriority(f))})}}
+function ma(a,b){D(a,HTMLSelectElement)&&(b=Array.from(b.children).find(d=>a.value===d.getAttribute("value")))&&b.setAttribute("selected","")}
+function na(a,b){return u(function*(){var d=a.querySelectorAll?a.querySelectorAll("use"):[];if(d.length===0)return a;var c={};for(var e=0;e<d.length;e++){var f=d[e].getAttribute("xlink:href");if(f){let g=document.querySelector(f);a.querySelector(f)||!g||c[f]||(c[f]=yield L(g,b,!0))}}d=Object.values(c);if(d.length){c=document.createElementNS("http://www.w3.org/1999/xhtml","svg");c.setAttribute("xmlns","http://www.w3.org/1999/xhtml");c.style.position="absolute";c.style.width="0";c.style.height="0";
+c.style.overflow="hidden";c.style.display="none";e=document.createElementNS("http://www.w3.org/1999/xhtml","defs");c.appendChild(e);for(f=0;f<d.length;f++)e.appendChild(d[f]);a.appendChild(c)}return a})}
+function L(a,b,d){return u(function*(){return d||!b.filter||b.filter(a)?Promise.resolve(a).then(c=>ja(c,b)).then(c=>ka(a,c,b)).then(c=>{D(c,Element)&&(la(a,c,b),E(a,c,":before",b),E(a,c,":after",b),D(a,HTMLTextAreaElement)&&(c.textContent=a.value),D(a,HTMLInputElement)&&c.setAttribute("value",a.value),ma(a,c));return c}).then(c=>na(c,b)):null})};const M=/url\((['"]?)([^'"]+?)\1\)/g,oa=/url\([^)]+\)\s*format\((["']?)([^"']+)\1\)/g,pa=/src:\s*(?:url\([^)]+\)\s*format\([^)]+\)[,;]\s*)+/g;function qa(a){var b=[];a.replace(M,(d,c,e)=>{b.push(e);return d});return b.filter(d=>!F(d))}
+function ra(a,b,d,c){return u(function*(){try{let e=d?(new URL(b,d||void 0)).toString():b,f;f=yield I(e,J[K(b).toLowerCase()]||"",c);return a.replace(new RegExp(`(url\\(['"]?)(${b.replace(/([.*+?^${}()|\[\]\/\\])/g,"\\$1")})(['"]?\\))`,"g"),`$1${f}$3`)}catch(e){}return a})}function sa(a,{K:b}){return b?a.replace(pa,d=>{for(;;){let [c,,e]=oa.exec(d)||[];if(!e)return"";if(e===b)return`src: ${c};`}}):a}
+function N(a,b,d){return u(function*(){if(a.search(M)===-1)return a;var c=sa(a,d);return qa(c).reduce((e,f)=>e.then(g=>ra(g,f,b,d)),Promise.resolve(c))})};function O(a,b,d){return u(function*(){var c,e=(c=b.style)==null?void 0:c.getPropertyValue(a);return e?(c=yield N(e,null,d),b.style.setProperty(a,c,b.style.getPropertyPriority(a)),!0):!1})}function ta(a,b){return u(function*(){(yield O("background",a,b))||(yield O("background-image",a,b));(yield O("mask",a,b))||(yield O("-webkit-mask",a,b))||(yield O("mask-image",a,b))||(yield O("-webkit-mask-image",a,b))})}
+function ua(a,b){return u(function*(){var d=D(a,HTMLImageElement);if(d&&!F(a.src)||D(a,SVGImageElement)&&!F(a.href.baseVal)){var c=d?a.src:a.href.baseVal,e=yield I(c,J[K(c).toLowerCase()]||"",b);yield new Promise((f,g)=>{a.onload=f;a.onerror=b.h?(...h)=>{try{f(b.h(...h))}catch(l){g(l)}}:g;a.decode&&(a.decode=f);a.loading==="lazy"&&(a.loading="eager");d?(a.srcset="",a.src=e):a.href.baseVal=e})}})}
+function va(a,b){return u(function*(){var d=w(a.childNodes).map(c=>P(c,b));yield Promise.all(d).then(()=>a)})}function P(a,b){return u(function*(){D(a,Element)&&(yield ta(a,b),yield ua(a,b),yield va(a,b))})};const Q={};function R(a){return u(function*(){var b=Q[a];if(b!=null)return b;b=yield(yield fetch(a)).text();b={url:a,cssText:b};return Q[a]=b})}function S(a,b){return u(function*(){var d=a.cssText,c=/url\(["']?([^"')]+)["']?\)/g,e=(d.match(/url\([^)]+\)/g)||[]).map(f=>u(function*(){var g=f.replace(c,"$1");g.startsWith("https://")||(g=(new URL(g,a.url)).href);return G(g,b.l,({result:h})=>{d=d.replace(f,`url(${h})`);return[f,h]})}));return Promise.all(e).then(()=>d)})}
+function T(a){if(a==null)return[];var b=[];a=a.replace(/(\/\*[\s\S]*?\*\/)/gi,"");for(var d=RegExp("((@.*?keyframes [\\s\\S]*?){([\\s\\S]*?}\\s*?)})","gi");;){var c=d.exec(a);if(c===null)break;b.push(c[0])}a=a.replace(d,"");d=/@import[\s\S]*?url\([^)]*\)[\s\S]*?;/gi;for(c=RegExp("((\\s*?(?:\\/\\*[\\s\\S]*?\\*\\/)?\\s*?@media[\\s\\S]*?){([\\s\\S]*?)}\\s*?})|(([\\s\\S]*?){([\\s\\S]*?)})","gi");;){let e=d.exec(a);if(e===null)if(e=c.exec(a),e===null)break;else d.lastIndex=c.lastIndex;else c.lastIndex=
+d.lastIndex;b.push(e[0])}return b}
+function wa(a,b){return u(function*(){var d=[],c=[];a.forEach(e=>{if("cssRules"in e)try{w(e.cssRules||[]).forEach((f,g)=>{if(f.type===CSSRule.IMPORT_RULE){let h=g+1;f=R(f.href).then(l=>S(l,b)).then(l=>T(l).forEach(p=>{try{e.insertRule(p,p.startsWith("@import")?h+=1:e.cssRules.length)}catch(x){}})).catch(()=>{});c.push(f)}})}catch(f){let g=a.find(h=>h.href==null)||document.styleSheets[0];e.href!=null&&c.push(R(e.href).then(h=>S(h,b)).then(h=>T(h).forEach(l=>{g.insertRule(l,g.cssRules.length)})).catch(()=>
+{}))}});return Promise.all(c).then(()=>{a.forEach(e=>{if("cssRules"in e)try{w(e.cssRules||[]).forEach(f=>{d.push(f)})}catch(f){}});return d})})}function xa(a){return a.filter(b=>b.type===CSSRule.FONT_FACE_RULE).filter(b=>b.style.getPropertyValue("src").search(M)!==-1)}function ya(a,b){return u(function*(){if(a.ownerDocument==null)throw Error("Provided element is not within a Document");var d=yield wa(w(a.ownerDocument.styleSheets),b);return xa(d)})}
+function za(a){function b(c){(c.style.fontFamily||getComputedStyle(c).fontFamily).split(",").forEach(e=>{d.add(e.trim().replace(/["']/g,""))});Array.from(c.children).forEach(e=>{e instanceof HTMLElement&&b(e)})}var d=new Set;b(a);return d}function Aa(a,b){return u(function*(){var d=yield ya(a,b),c=za(a);return(yield Promise.all(d.filter(e=>c.has(e.style.fontFamily.trim().replace(/["']/g,""))).map(e=>N(e.cssText,e.parentStyleSheet?e.parentStyleSheet.href:null,b)))).join("\n")})}
+function Ba(a,b){return u(function*(){var d=b.m!=null?b.m:b.A?null:yield Aa(a,b);if(d){let c=document.createElement("style");c.appendChild(document.createTextNode(d));a.firstChild?a.insertBefore(c,a.firstChild):a.appendChild(c)}})};function Ca(a,b={}){return u(function*(){var {width:d,height:c}=B(a,b),e=yield L(a,b,!0);yield Ba(e,b);yield P(e,b);v(e,b);return yield ca(e,d,c)})}
+function Da(a,b={}){return u(function*(){var {width:d,height:c}=B(a,b),e=yield Ca(a,b);e=yield C(e);var f=document.createElement("canvas"),g=f.getContext("2d"),h=b.I||window.devicePixelRatio||1,l=b.j||d,p=b.i||c;f.width=l*h;f.height=p*h;!b.L&&(f.width>16384||f.height>16384)&&(f.width>16384&&f.height>16384?f.width>f.height?(f.height*=16384/f.width,f.width=16384):(f.width*=16384/f.height,f.height=16384):f.width>16384?(f.height*=16384/f.width,f.width=16384):(f.width*=16384/f.height,f.height=16384));
+f.style.width=`${l}`;f.style.height=`${p}`;b.backgroundColor&&(g.fillStyle=b.backgroundColor,g.fillRect(0,0,f.width,f.height));g.drawImage(e,0,0,f.width,f.height);return f})}function Ea(a,b={}){return u(function*(){return(yield Da(a,b)).toDataURL()})};const Fa=["gemini.google.com","corp.google.com","proxy.googlers.com"];function V(a){a=Number(a.replace(/px$/,""));return Number.isFinite(a)?a:0}function W(){return document.body.querySelectorAll('[class*="animate"]').length>0}function X(a,b){var d=document.createElement("canvas");d.width=a;d.height=b;return d.toDataURL("image/png")}const Y=X(1,1);
+function Z(a,b){return u(function*(){var d=Math.max(b?b.width:a.offsetWidth,1),c=Math.max(b?b.height:a.offsetHeight,1),e=HTMLCanvasElement.prototype.toDataURL;b&&(HTMLCanvasElement.prototype.toDataURL=function(f,g){var h;if(h=this.isConnected&&a.contains(this)){{let n=this.getBoundingClientRect();if(n.width===0||n.height===0)h=!1;else if(window.getComputedStyle(this).position==="fixed")h=n.bottom>0&&n.top<b.height&&n.right>0&&n.left<b.width;else{h=a.getBoundingClientRect();var l=n.top-h.top,p=n.left-
+h.left,x=n.right-h.left;h=n.bottom-h.top>b.scrollTop&&l<b.scrollTop+b.height&&x>b.scrollLeft&&p<b.scrollLeft+b.width}}h=!h}return h?"data:,":e.call(this,f,g)});try{let f=window.getComputedStyle(a),g=b?`${V(f.marginTop)-b.scrollTop}px`:void 0,h=b?`${V(f.marginLeft)-b.scrollLeft}px`:void 0,l=`${Math.max(a.offsetWidth,d)}px`,p,x=`${Math.max(a.offsetHeight,c+((p=b==null?void 0:b.scrollTop)!=null?p:0))}px`;return yield Ea(a,Object.assign({},{width:d,height:c,j:d,i:c},b?{style:{width:l,height:x,marginTop:g,
+marginLeft:h,marginBlockStart:g,marginInlineStart:h}}:{},{A:!0,filter:n=>{if(n.tagName==="IMG"){let U=n.getAttribute("src");if(!U||U.trim()===""||n.style.display==="none")return!1}return!0},o:Y,h:()=>Y}))}catch(f){return X(d,c)}finally{HTMLCanvasElement.prototype.toDataURL=e}})}
+function Ga(){return u(function*(){var a=document.body.offsetWidth,b=document.body.offsetHeight,d=document.body.cloneNode(!0);d.querySelectorAll('[class*="animate"]').forEach(c=>{c.classList.remove(...Array.from(c.classList).filter(e=>e.startsWith("animate")))});d.style.width=`${a}px`;d.style.height=`${b}px`;return d})}
+function Ha(a){return u(function*(){var b={width:window.innerWidth||document.documentElement.clientWidth||document.body.offsetWidth,height:window.innerHeight||document.documentElement.clientHeight||document.body.offsetHeight,scrollTop:window.scrollY||document.documentElement.scrollTop||document.body.scrollTop||0,scrollLeft:window.scrollX||document.documentElement.scrollLeft||document.body.scrollLeft||0},d=document.body;if(W()){let c=yield Ga();d=c;document.body.appendChild(c)}b=yield Z(d,b);W()&&
+document.body.removeChild(d);window.parent.postMessage({type:"SEND_SCREENSHOT",image:b,topOffset:0},a.origin)})}function Ia(a){return u(function*(){var b={type:"SEND_SCREENSHOT_FOR_DATA_VISUALIZATION",image:yield Z(document.body),topOffset:0};window.parent.postMessage(b,a.origin)})}window.addEventListener("message",a=>u(function*(){if(Fa.some(d=>a.origin.includes(d))){var b=a.data;b&&(b.type==="MAKE_SCREENSHOT"&&(yield Ha(a)),b.type==="MAKE_SCREENSHOT_FOR_DATA_VISUALIZATION"&&(yield Ia(a)))}}));
+})();</script><script data-bard-client-injected="true">(function() {
+  // Ensure this script is executed only once
+  if (window.firebaseAuthBridgeScriptLoaded) {
+    return;
+  }
+  window.firebaseAuthBridgeScriptLoaded = true;
+
+  let nextTokenPromiseId = 0;
+
+  // Stores { resolve, reject } for ongoing token requests
+  const pendingTokenPromises = {};
+
+  // Listen for messages from the Host Application
+  window.addEventListener('message', function(event) {
+
+    const messageData = event.data;
+
+  if (messageData && messageData.type === 'RESOLVE_NEW_FIREBASE_TOKEN') {
+      const { success, token, error, promiseId } = messageData ?? {};
+      if (pendingTokenPromises[promiseId]) {
+        if (success) {
+          pendingTokenPromises[promiseId].resolve(token);
+        } else {
+          pendingTokenPromises[promiseId].reject(new Error(error || 'Token refresh failed from host.'));
+        }
+        delete pendingTokenPromises[promiseId];
+      }
+    }
+  });
+
+  // Expose a function for the Generated App to request a new Firebase token
+  window.requestNewFirebaseToken = function() {
+    const currentPromiseId = nextTokenPromiseId++;
+    const promise = new Promise((resolve, reject) => {
+      pendingTokenPromises[currentPromiseId] = { resolve, reject };
+    });
+    if (window.parent && window.parent !== window) {
+      window.parent.postMessage({
+        type: 'REQUEST_NEW_FIREBASE_TOKEN',
+        promiseId: currentPromiseId
+      }, '*');
+    } else {
+      pendingTokenPromises[currentPromiseId].reject(new Error('No parent window to request token from.'));
+      delete pendingTokenPromises[currentPromiseId];
+    }
+    return promise;
+  };
+})();</script><script data-bard-client-injected="true">
+let realOriginalGetUserMedia = null;
+if (navigator.mediaDevices && navigator.mediaDevices.getUserMedia) {
+  realOriginalGetUserMedia = navigator.mediaDevices.getUserMedia.bind(navigator.mediaDevices);
+}
+
+(function() {
+  if (navigator.mediaDevices && navigator.mediaDevices.__proto__) {
+    try {
+      Object.defineProperty(navigator.mediaDevices.__proto__, 'getUserMedia', {
+        get: function() {
+          return undefined; // Or throw an error
+        },
+        configurable: false
+      });
+    } catch (error) {
+      console.error("Error defining prototype getter:", error);
+    }
+  }
+})();
+
+(function() {
+  const pendingMediaResolvers = {};
+  let nextMediaPromiseId = 0;
+
+  function requestMediaPermissions(constraints) {
+    const mediaPromiseId = nextMediaPromiseId++;
+    const promise = new Promise((resolve, reject) => {
+      pendingMediaResolvers[mediaPromiseId] = (granted) => {
+        delete pendingMediaResolvers[mediaPromiseId];
+        resolve(granted);
+      };
+    });
+
+    window.parent.postMessage({
+      type: 'requestMediaPermission',
+      constraints: constraints,
+      promiseId: mediaPromiseId,
+    }, '*');
+
+    return promise;
+  }
+
+  let originalGetUserMedia = realOriginalGetUserMedia;
+
+  function interceptGetUserMedia() {
+    if (navigator.mediaDevices) {
+      Object.defineProperty(navigator.mediaDevices, 'getUserMedia', {
+        value: function(constraints) {
+          return requestMediaPermissions(constraints).then((granted) => {
+            if (granted) {
+              if (originalGetUserMedia) {
+                return originalGetUserMedia(constraints);
+              } else {
+                throw new Error("Original getUserMedia not available.");
+              }
+            } else {
+              throw new DOMException('Permission denied', 'NotAllowedError');
+            }
+          });
+        },
+        writable: false,
+        configurable: false
+      });
+    }
+  }
+
+  interceptGetUserMedia();
+
+  const observer = new MutationObserver(function(mutationsList, observer) {
+    for (const mutation of mutationsList) {
+      if (mutation.type === 'reconfigured' && mutation.name === 'getUserMedia' && mutation.object === navigator.mediaDevices) {
+        interceptGetUserMedia();
+      } else if (mutation.type === 'attributes' && mutation.attributeName === 'getUserMedia' && mutation.target === navigator.mediaDevices) {
+        interceptGetUserMedia();
+      } else if (mutation.type === 'childList' && mutation.addedNodes) {
+        mutation.addedNodes.forEach(node => {
+          if (node === navigator.mediaDevices) {
+            interceptGetUserMedia();
+          }
+        });
+      }
+    }
+  });
+
+  function interceptSpeechRecognition() {
+    if (!window.SpeechRecognition && !window.webkitSpeechRecognition) {
+      return;
+    }
+
+    const OriginalSpeechRecognition = window.SpeechRecognition || window.webkitSpeechRecognition;
+
+    const SpeechRecognitionWrapper = function(...args) {
+      const recognizer = new OriginalSpeechRecognition(...args);
+      const originalStart = recognizer.start.bind(recognizer);
+
+      recognizer.start = function() {
+        requestMediaPermissions({ audio: true }).then(granted => {
+          if (granted) {
+            originalStart();
+          } else {
+            const errorEvent = new SpeechRecognitionErrorEvent('error');
+            errorEvent.error = 'not-allowed'; // This is the standard error for permission denial.
+            recognizer.dispatchEvent(errorEvent);
+          }
+        });
+      };
+
+      return recognizer;
+    };
+
+    SpeechRecognitionWrapper.prototype = OriginalSpeechRecognition.prototype;
+    SpeechRecognitionWrapper.prototype.constructor = SpeechRecognitionWrapper;
+
+    if (window.SpeechRecognition) {
+      window.SpeechRecognition = SpeechRecognitionWrapper;
+    }
+    if (window.webkitSpeechRecognition) {
+      window.webkitSpeechRecognition = SpeechRecognitionWrapper;
+    }
+  }
+
+  interceptSpeechRecognition();
+
+  window.addEventListener('message', function(event) {
+    if (event.data) {
+      if (event.data.type === 'resolveMediaPermission') {
+        const { promiseId, granted } = event.data;
+        if (pendingMediaResolvers[promiseId]) {
+          pendingMediaResolvers[promiseId](granted);
+        }
+      }
+    }
+  });
+
+})();</script><script ws-interception-config="{&quot;parentOrigin&quot;:&quot;https://gemini.google.com&quot;,&quot;proxiedDomains&quot;:[]}" data-bard-client-injected="true">(function(){'use strict';var u=typeof Object.defineProperties=="function"?Object.defineProperty:function(b,d,e){if(b==Array.prototype||b==Object.prototype)return b;b[d]=e.value;return b};function v(b){b=["object"==typeof globalThis&&globalThis,b,"object"==typeof window&&window,"object"==typeof self&&self,"object"==typeof global&&global];for(var d=0;d<b.length;++d){var e=b[d];if(e&&e.Math==Math)return e}throw Error("Cannot find global object");}var w=v(this);
+function y(b,d){if(d)a:{var e=w;b=b.split(".");for(var h=0;h<b.length-1;h++){var k=b[h];if(!(k in e))break a;e=e[k]}b=b[b.length-1];h=e[b];d=d(h);d!=h&&d!=null&&u(e,b,{configurable:!0,writable:!0,value:d})}}function z(b){function d(h){return b.next(h)}function e(h){return b.throw(h)}return new Promise(function(h,k){function m(n){n.done?h(n.value):Promise.resolve(n.value).then(d,e).then(m,k)}m(b.next())})}y("globalThis",function(b){return b||w});/*
+
+ Copyright The Closure Library Authors.
+ SPDX-License-Identifier: Apache-2.0
+*/
+function A(b,d){function e(){}e.prototype=d.prototype;b.i=d.prototype;b.prototype=new e;b.prototype.constructor=b;b.h=function(h,k,m){for(var n=Array(arguments.length-2),p=2;p<arguments.length;p++)n[p-2]=arguments[p];return d.prototype[k].apply(h,n)}};function B(b,d,e="*"){function h(a){if(typeof a==="string")return F.encode(a).buffer;if(a instanceof ArrayBuffer)return a.slice(0);if(ArrayBuffer.isView(a))return a.buffer.slice(a.byteOffset,a.byteOffset+a.byteLength);throw Error("Invalid data type");}function k(a){a=h(a);var f={type:"send",data:new Uint8Array(a)},g;(g=r)==null||g.postMessage(f,[a])}function m(){if(!r)throw Error("Data port not captured yet.");r.onmessage=a=>{if(a.data.type==="message"){a=new MessageEvent("message",{data:G.decode(a.data.data)});
+let f;(f=c.onmessage)==null||f.call(c,a);c.dispatchEvent(a)}}}function n(){if(!t)throw Error("Control port not captured yet.");t.onmessage=a=>{switch(a.data.type){case "open":l=1;var f=new Event("open"),g;(g=c.onopen)==null||g.call(c,f);c.dispatchEvent(f);q.forEach(H=>{k(H)});q=[];break;case "close":g=a.data;l=3;g=new CloseEvent("close",{code:g.code,reason:g.reason,wasClean:g.wasClean});(f=c.onclose)==null||f.call(c,g);c.dispatchEvent(g);break;case "error":l=3;f=new Event("error");let x;(x=c.onerror)==
+null||x.call(c,f);c.dispatchEvent(f)}}}function p(a){return z(function*(){var f=new MessageChannel;t=f.port1;var g=new MessageChannel;r=g.port1;n();m();window.parent.postMessage({type:"websocket_open",portOrdering:["control","data"],url:b,protocols:a||[],connectionId:I},e,[f.port2,g.port2])}())}var c=Reflect.construct(EventTarget,[],new.target);c.CONNECTING=0;c.OPEN=1;c.CLOSING=2;c.CLOSED=3;c.url=b;c.binaryType="arraybuffer";c.protocol="";c.extensions="";var l=0,t=null,r=null,q=[],F=new TextEncoder,
+G=new TextDecoder;c.onopen=null;c.onmessage=null;c.onclose=null;c.onerror=null;Object.defineProperty(c,"readyState",{get:()=>l,enumerable:!0,configurable:!0});Object.defineProperty(c,"bufferedAmount",{get:()=>{var a=0;q.forEach(f=>{a+=typeof f==="string"?f.length:f.byteLength});return a},enumerable:!0,configurable:!0});var I=function(){var a;return((a=globalThis.crypto)==null?0:a.randomUUID)?globalThis.crypto.randomUUID():"xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx".replace(/[xy]/g,f=>{var g=Math.random()*
+16|0;return(f==="x"?g:g&3|8).toString(16)})}();c.send=a=>{if(l===1)a instanceof Blob?a.arrayBuffer().then(f=>{k(f)}):k(a);else if(l===0)if(typeof a==="string")q.push(a);else if(a instanceof ArrayBuffer||ArrayBuffer.isView(a))q.push(h(a));else throw Error("Sending Blob is not supported before the connection is open.");else console.debug("WebSocket send called in CLOSING or CLOSED state; ignored.")};c.close=(a=1E3,f="")=>{if(l!==2&&l!==3){l=2;a={type:"close",code:a,reason:f,wasClean:a===1E3};var g;
+(g=t)==null||g.postMessage(a)}};Promise.resolve().then(()=>p(d));return c}A(B,EventTarget);var C=document.currentScript,D=C==null?void 0:C.getAttribute("ws-interception-config");if(!D)throw Error("WebSocket Interceptor: Missing ws-interception-config attribute in the script tag.");var E=JSON.parse(D);if(!E.parentOrigin||typeof E.parentOrigin!=="string")throw Error("WebSocket Interceptor: Invalid parentOrigin in ws-interception-config");
+(function(b){var d=Object.getOwnPropertyDescriptor(window,"WebSocket");if(!d||d.writable||d.configurable)d=Object.assign(function(e,h){try{let k=(new URL(e)).hostname;if(b.proxiedDomains.some(m=>k===m||k.endsWith(`.${m}`)))return new B(e,h,b.parentOrigin)}catch(k){throw window.parent.postMessage({type:"websocket_blocked",url:e,reason:"blocked_invalid_url"},b.parentOrigin),new DOMException(`WebSocket connection to '${e}' is not allowed in Canvas.`,"SecurityError");}window.parent.postMessage({type:"websocket_blocked",
+url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMException(`WebSocket connection to '${e}' is not allowed in Canvas.`,"SecurityError");},{CONNECTING:0,OPEN:1,CLOSING:2,CLOSED:3}),Object.defineProperty(window,"WebSocket",{value:d,writable:!1,configurable:!1})})({proxiedDomains:E.proxiedDomains||[],parentOrigin:E.parentOrigin});}).call(this);
+</script><script data-bard-client-injected="true">((function(modelInformation) {
+  const originalFetch = window.fetch;
+  // TODO: b/421908508 - Move these out of the script and match all generative AI model calls.
+  let googleLlmBaseApiUrls = [
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.textModelName + ':streamGenerateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.textModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageModelName + ':predict',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageModelName + ':predictLongRunning',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageEditModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageTransformModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.videoModelName + ':predict',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.videoModelName + ':predictLongRunning',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.ttsModelName + ':generateContent',
+  ];
+  modelInformation.deprecatedTextModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
+    );
+  });
+  modelInformation.deprecatedImageModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':predict',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':predictLongRunning',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
+    );
+  });
+  modelInformation.deprecatedGenerateImageModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
+    );
+  });
+  modelInformation.deprecatedImageTransformModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
+    );
+  });
+
+  const pendingFetchResolvers = {};
+  let nextPromiseId = 0;
+
+  function handleStringInput(input, optionsArgument) {
+    const actualUrl = input;
+    const fetchCallArgs = [actualUrl, optionsArgument];
+    const effectiveOptions = optionsArgument || {};
+    const bodyForApiKeyCheck = effectiveOptions.body;
+    const bodyForPostMessage = effectiveOptions.body;
+    return { actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage };
+  }
+
+  function handleRequestInput(input, optionsArgument) {
+    const actualUrl = input.url;
+    const fetchCallArgs = [input, optionsArgument];
+    const effectiveOptions = { method: input.method, headers: new Headers(input.headers) };
+    let bodyForApiKeyCheck;
+    let bodyForPostMessage;
+
+    if (optionsArgument) {
+      if (optionsArgument.method) effectiveOptions.method = optionsArgument.method;
+      if (optionsArgument.headers) effectiveOptions.headers = new Headers(optionsArgument.headers);
+      if ('body' in optionsArgument) {
+        bodyForApiKeyCheck = optionsArgument.body;
+        bodyForPostMessage = optionsArgument.body;
+      } else {
+        bodyForApiKeyCheck = undefined;
+        bodyForPostMessage = input.body;
+      }
+    } else {
+      bodyForApiKeyCheck = undefined;
+      bodyForPostMessage = input.body;
+    }
+    return { actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage };
+  }
+
+  window.fetch = function(input, optionsArgument) {
+    let actualUrl;
+    let fetchCallArgs;
+    let effectiveOptions = {};
+    let bodyForApiKeyCheck;
+    let bodyForPostMessage;
+
+    if (typeof input === 'string') {
+      ({actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage} = handleStringInput(input, optionsArgument));
+    } else if (input instanceof Request) {
+      ({actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage} = handleRequestInput(input, optionsArgument));
+    } else {
+      return originalFetch.apply(window, [input, optionsArgument]);
+    }
+
+    effectiveOptions.method = effectiveOptions.method || 'GET';
+    if (!effectiveOptions.headers) {
+      effectiveOptions.headers = new Headers();
+    }
+
+
+    if (typeof actualUrl === 'string' && googleLlmBaseApiUrls.some((url) => actualUrl.startsWith(url))) {
+      let apiKeyIsNull = true;
+
+      const regex = new RegExp("models/([^:]+)");
+      const modelNameMatch = actualUrl.match(regex);
+      const modelName = modelNameMatch ? modelNameMatch[1] : 'unspecified';
+
+
+      try {
+        const urlObject = new URL(actualUrl);  // Use URL object for robust parsing
+        const apiKeyParam = urlObject.searchParams.get('key');
+        if (apiKeyParam) {
+          apiKeyIsNull = false;
+        }
+      } catch (e) {
+        // Continue checks even if URL parsing fails
+      }
+
+      if (apiKeyIsNull && effectiveOptions.headers) {
+        const h = new Headers(effectiveOptions.headers);
+        const apiKeyHeaderValue = h.get('X-API-Key') || h.get('x-api-key');
+        if (apiKeyHeaderValue) {
+          apiKeyIsNull = false;
+          return originalFetch.apply(window, fetchCallArgs);
+        }
+      }
+
+      if (apiKeyIsNull && effectiveOptions.method && ['POST', 'PUT', 'PATCH'].includes(effectiveOptions.method.toUpperCase()) && typeof bodyForApiKeyCheck === 'string') {
+        try {
+          const bodyData = JSON.parse(bodyForApiKeyCheck);
+          if (bodyData && bodyData.apiKey) {
+            apiKeyIsNull = false;
+            return originalFetch.apply(window, fetchCallArgs);
+          }
+        } catch (e) {
+          // Ignore JSON parsing errors
+        }
+      }
+
+      if(apiKeyIsNull) {
+        const promiseId = nextPromiseId++;
+        const promise = new Promise((resolve) => {
+          pendingFetchResolvers[promiseId] = (resolvedResponse) => {
+            delete pendingFetchResolvers[promiseId];
+            resolve(resolvedResponse);
+          };
+        });
+
+        let serializedBodyForPostMessage;
+        if (typeof bodyForPostMessage === 'string' || bodyForPostMessage == null) {
+            serializedBodyForPostMessage = bodyForPostMessage;
+        } else if (bodyForPostMessage instanceof ReadableStream) {
+            serializedBodyForPostMessage = null;
+        } else {
+            try {
+                serializedBodyForPostMessage = JSON.stringify(bodyForPostMessage);
+            } catch (e) {
+                serializedBodyForPostMessage = null;
+            }
+        }
+
+        const messageOptions = {
+            method: effectiveOptions.method,
+            headers: Object.fromEntries(new Headers(effectiveOptions.headers).entries()),
+            body: serializedBodyForPostMessage
+        };
+
+        window.parent.postMessage({
+          type: 'requestFetch',
+          url: actualUrl,
+          modelName: modelName,
+          options: messageOptions,
+          promiseId: promiseId,
+        }, '*');
+
+        return promise;
+      }
+      return originalFetch.apply(window, fetchCallArgs);
+    }
+    return originalFetch.apply(window, fetchCallArgs);
+  };
+
+  window.addEventListener('message', function(event) {
+    if (event.data && event.data.type === 'resolveFetch') {
+      const { promiseId, response } = event.data;
+      if (pendingFetchResolvers[promiseId]) {
+        try {
+          const reconstructedResponse = new Response(response.body, {
+            status: response.status,
+            statusText: response.statusText,
+            headers: new Headers(response.headers),
+          });
+          pendingFetchResolvers[promiseId](reconstructedResponse);
+        } catch (error) {
+          pendingFetchResolvers[promiseId](new Response(null, { status: 500, statusText: "Interceptor Response Reconstruction Error" }));
+        }
+      }
+    }
+  });
+
+}))({"textModelName":"gemini-3-flash-preview","imageModelName":"imagen-4.0-generate-001","imageEditModelName":"gemini-3.1-flash-image","imageTransformModelName":"gemini-3-pro-image","videoModelName":"veo-2.0-generate-001","ttsModelName":"gemini-2.5-flash-preview-tts","deprecatedTextModelNames":["gemini-2.0-flash","gemini-2.5-flash","gemini-2.5-flash-preview-04-17","gemini-2.5-flash-preview-05-20","gemini-2.5-flash-preview-09-2025"],"deprecatedImageModelNames":["imagen-3.0-generate-001","imagen-3.0-generate-002"],"deprecatedGenerateImageModelNames":["gemini-2.5-flash-image-preview","gemini-2.5-flash-image","gemini-3.1-flash-image-preview"],"deprecatedImageTransformModelNames":["gemini-3-pro-image-preview-11-2025"]})</script><script data-bard-client-injected="true">(function() {
+  const OVERLAY_SELECTOR =
+    'dialog[open], [role="dialog"], [role="alertdialog"], [role="menu"], [role="listbox"], [role="combobox"]';
+
+  function isVisibleOverlay(element) {
+    if (element.closest('[hidden], [aria-hidden="true"], [inert]')) {
+      return false;
+    }
+    if (window.getComputedStyle(element).visibility === 'hidden') {
+      return false;
+    }
+    for (let cur = element; cur; cur = cur.parentElement) {
+      if (window.getComputedStyle(cur).display === 'none') {
+        return false;
+      }
+    }
+    return true;
+  }
+
+  function hasOpenOverlay() {
+    const candidates = document.querySelectorAll(OVERLAY_SELECTOR);
+    for (let i = 0; i < candidates.length; i++) {
+      if (isVisibleOverlay(candidates[i])) {
+        return true;
+      }
+    }
+    try {
+      if (document.querySelector('[popover]:popover-open')) {
+        return true;
+      }
+    } catch (e) {
+      // Ignore engines that do not support :popover-open.
+    }
+    return false;
+  }
+
+  function isNonEmptySearchInput(target) {
+    return (
+      Boolean(target) &&
+      target.tagName === 'INPUT' &&
+      typeof target.type === 'string' &&
+      target.type.toLowerCase() === 'search' &&
+      typeof target.value === 'string' &&
+      target.value.length > 0
+    );
+  }
+
+  function shouldIgnoreEscape(event) {
+    return (
+      event.key !== 'Escape' ||
+      event.altKey ||
+      event.ctrlKey ||
+      event.metaKey ||
+      event.shiftKey ||
+      event.isComposing ||
+      event.repeat ||
+      event.keyCode === 229 ||
+      isNonEmptySearchInput(event.target)
+    );
+  }
+
+  let shouldIgnoreCaptureState = false;
+
+  window.addEventListener(
+    'keydown',
+    function(event) {
+      if (event.key === 'Escape') {
+        shouldIgnoreCaptureState =
+          hasOpenOverlay() || isNonEmptySearchInput(event.target);
+      }
+    },
+    {capture: true},
+  );
+
+  window.addEventListener('keydown', function(event) {
+    if (
+      shouldIgnoreEscape(event) ||
+      event.defaultPrevented ||
+      shouldIgnoreCaptureState
+    ) {
+      return;
+    }
+    const wasBlockedOnCapture = shouldIgnoreCaptureState;
+    queueMicrotask(function() {
+      if (event.defaultPrevented || wasBlockedOnCapture) {
+        return;
+      }
+      if (window.parent && window.parent !== window) {
+        window.parent.postMessage({'type': 'escapeKey'}, '*');
+      }
+    });
+  });
+})();</script><script data-bard-client-injected="true">(function() {
+  function normalizeSlug(str) {
+    try {
+      return str
+        .trim()
+        .toLowerCase()
+        .replace(/[^p{L}p{N}s_-]/gu, '')
+        .replace(/s+/g, '-');
+    } catch (e) {
+      return str
+        .trim()
+        .toLowerCase()
+        .replace(/[^a-z0-9s_-]/g, '')
+        .replace(/s+/g, '-');
+    }
+  }
+
+  function findTargetElement(hash) {
+    if (!hash || hash === '#') {
+      return null;
+    }
+    const rawId = hash.startsWith('#') ? hash.slice(1) : hash;
+    let decodedId = rawId;
+    try {
+      decodedId = decodeURIComponent(rawId);
+    } catch (e) {
+      // Ignore URI malformed errors.
+    }
+
+    // 1. Direct ID match (raw and decoded).
+    let target = document.getElementById(rawId) || document.getElementById(decodedId);
+    if (target) {
+      return target;
+    }
+
+    // 2. Name attribute match (<a name="...">).
+    try {
+      if (typeof CSS !== 'undefined' && CSS.escape) {
+        target =
+          document.querySelector('[name="' + CSS.escape(rawId) + '"]') ||
+          document.querySelector('[name="' + CSS.escape(decodedId) + '"]');
+      } else {
+        const namedElements = document.getElementsByName(rawId);
+        if (namedElements && namedElements.length > 0) {
+          return namedElements[0];
+        }
+      }
+    } catch (e) {
+      // Ignore querySelector syntax errors.
+    }
+    if (target) {
+      return target;
+    }
+
+    // 3. Match heading text by slug (for Markdown TOCs where headings lack explicit IDs).
+    const targetSlug = normalizeSlug(decodedId);
+    if (targetSlug) {
+      for (const heading of document.querySelectorAll('h1, h2, h3, h4, h5, h6')) {
+        if (normalizeSlug(heading.textContent || '') === targetSlug) {
+          return heading;
+        }
+      }
+    }
+
+    return null;
+  }
+
+  document.addEventListener('click', function(event) {
+    const target = event.target;
+    const anchor = target && typeof target.closest === 'function' ? target.closest('a') : null;
+    if (!anchor) {
+      return;
+    }
+
+    const href = anchor.getAttribute('href');
+    if (
+      !href ||
+      href.trim().toLowerCase().startsWith('javascript:') ||
+      anchor.hasAttribute('download')
+    ) {
+      return;
+    }
+
+    // Check if the link is an in-page hash / anchor link.
+    if (href.startsWith('#')) {
+      event.preventDefault();
+      const targetElement = findTargetElement(href);
+      if (targetElement) {
+        targetElement.scrollIntoView({behavior: 'smooth', block: 'start'});
+      }
+      return;
+    }
+
+    // Check if the URL has the same origin/pathname but with a hash.
+    try {
+      const url = new URL(anchor.href, window.location.href);
+      if (
+        url.hash &&
+        url.origin === window.location.origin &&
+        url.pathname === window.location.pathname
+      ) {
+        event.preventDefault();
+        const targetElement = findTargetElement(url.hash);
+        if (targetElement) {
+          targetElement.scrollIntoView({behavior: 'smooth', block: 'start'});
+        }
+        return;
+      }
+    } catch (e) {
+      // Fall through if URL parsing fails.
+    }
+
+    // For all external or full navigation links, prevent iframe-level navigation
+    // (which breaks in AGSA WebView or sandboxed iframes) and ensure they open
+    // safely in a new tab/window.
+    if (anchor.target !== '_blank') {
+      event.preventDefault();
+      window.open(anchor.href, '_blank', 'noopener,noreferrer');
+    }
+  }, {capture: true});
+})();</script><script data-bard-client-injected="true">(function(){'use strict';function a(){window.parent.postMessage({type:"interaction"},"*")}window.addEventListener("click",a,{capture:!0,passive:!0});window.addEventListener("touchstart",a,{capture:!0,passive:!0});window.addEventListener("keydown",a,{capture:!0,passive:!0});}).call(this);
+</script><script data-bard-client-injected="true">(function() {
+  const originalConsoleLog = console.log;
+  const originalConsoleError = console.error;
+
+    /**
+   * Normalizes an error event or a promise rejection reason into a structured error object.
+   * @param {*} errorEventOrReason The error object or reason.
+   * @return {object} Structured error data { message, name, stack }.
+   */
+  function getErrorObject(errorEventOrReason) {
+    if (errorEventOrReason instanceof Error) {
+      return {
+        message: errorEventOrReason.message,
+        name: errorEventOrReason.name,
+        stack: errorEventOrReason.stack,
+      };
+    }
+    // Fallback for non-Error objects.
+    try {
+      return {
+        message: JSON.stringify(errorEventOrReason),
+        name: 'UnknownErrorType',
+        stack: null,
+      };
+    } catch (e) {
+      return {
+        message: String(errorEventOrReason),
+        name: 'UnknownErrorTypeNonStringifiable',
+        stack: null,
+      };
+    }
+  }
+
+  /**
+   * Converts an array of arguments (from log/error) into a single string.
+   * Handles Error objects specially to include their message and stack.
+   * @param {Array<*>} args - Arguments passed to console methods.
+   * @return {string} A string representation of the arguments.
+   */
+  function stringifyArgs(args) {
+    return args
+      .map((arg) => {
+        if (arg instanceof Error) {
+          const {message, stack} = arg;
+          return `Error: ${message}${stack ? ('\nStack: ' + stack) : ''}`;
+        }
+        if (typeof arg === 'object' && arg !== null) {
+          try {
+            return JSON.stringify(arg);
+          } catch (error) {
+            return '[Circular Object]';
+          }
+        } else {
+          return String(arg);
+        }
+      })
+      .join(' ');
+  }
+
+  console.log = function(...args) {
+    const logString = stringifyArgs(args);
+    window.parent.postMessage({ type: 'log', message: logString }, '*');
+    originalConsoleLog.apply(console, args);
+  };
+
+  console.error = function(...args) {
+    let errorData;
+    if (args.length > 0 && args[0] instanceof Error) {
+      const err = args[0];
+      // If the first arg is an Error, capture its details.
+      errorData = {
+        type: 'error',
+        source: 'CONSOLE_ERROR',
+        ...getErrorObject(err),
+        rawArgsString: stringifyArgs(args.slice(1)),
+        timestamp: new Date().toISOString(),
+      };
+    } else {
+      // If not an Error object, treat all args as a general error message.
+      errorData = {
+        type: 'error',
+        source: 'CONSOLE_ERROR',
+        message: stringifyArgs(args),
+        name: 'ConsoleLoggedError',
+        stack: null,
+        timestamp: new Date().toISOString(),
+      };
+    }
+    window.parent.postMessage(errorData, '*');
+    originalConsoleError.apply(console, args);
+  };
+
+  // Listen for global unhandled synchronous errors.
+  window.addEventListener('error', function(event) {
+    const errorDetails = event.error ? getErrorObject(event.error) : {
+      message: event.message,
+      name: 'GlobalError',
+      stack: null,
+      filename: event.filename,
+      lineno: event.lineno,
+      colno: event.colno,
+    };
+
+    window.parent.postMessage({
+      type: 'error',
+      source: 'global',
+      ...errorDetails,
+      message: errorDetails.message || event.message,
+      timestamp: new Date().toISOString(),
+    }, '*');
+  });
+
+  // Listen for unhandled promise rejections (asynchronous errors).
+  window.addEventListener('unhandledrejection', function(event) {
+    const errorDetails = getErrorObject(event.reason);
+
+    window.parent.postMessage({
+      type: 'error',
+      source: 'unhandledrejection',
+      ...errorDetails,
+      message: errorDetails.message || 'Unhandled Promise Rejection',
+      timestamp: new Date().toISOString(),
+    }, '*');
+  });
+
+})();</script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+  <title>CHS Hedging | Centro de Control Clearing &amp; CFTC/NFA</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --chs-sidebar: #142217;
+      --chs-sidebar-hover: #1E3122;
+      --chs-primary: #4E6E1E;
+      --chs-primary-dark: #3B5416;
+      --chs-accent: #8CE043;
+      --chs-bg: #F3F5F2;
+      --chs-border: #DCE0D8;
+      --chs-text: #1A241B;
+      --chs-muted: #5E695F;
+    }
+    * { box-sizing: border-box; }
+    body {
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      background-color: var(--chs-bg);
+      color: var(--chs-text);
+      margin: 0;
+      -webkit-font-smoothing: antialiased;
+    }
+    .font-mono-num {
+      font-family: 'JetBrains Mono', monospace;
+      font-variant-numeric: tabular-nums;
+    }
+    .panel-card {
+      background: #FFFFFF;
+      border: 1px solid var(--chs-border);
+      box-shadow: 0 1px 2px rgba(20, 34, 23, 0.04);
+    }
+    .kpi-card {
+      background: #FFFFFF;
+      border: 1px solid var(--chs-border);
+      transition: all 0.16s ease;
+    }
+    .kpi-card:hover {
+      border-color: #9AB372;
+      transform: translateY(-1px);
+      box-shadow: 0 4px 10px rgba(20, 34, 23, 0.06);
+    }
+    .kpi-card-active {
+      border: 2px solid var(--chs-primary) !important;
+      background: #FAFDF6;
+    }
+    .nav-item {
+      color: #C2CEC4;
+      transition: all 0.15s ease;
+      border-left: 3px solid transparent;
+    }
+    .nav-item:hover {
+      background-color: var(--chs-sidebar-hover);
+      color: #FFFFFF;
+    }
+    .nav-active {
+      background-color: #213725 !important;
+      color: #FFFFFF !important;
+      border-left-color: var(--chs-accent) !important;
+      font-weight: 600;
+    }
+    ::-webkit-scrollbar { width: 7px; height: 7px; }
+    ::-webkit-scrollbar-track { background: #EDF0EB; }
+    ::-webkit-scrollbar-thumb { background: #B8C2B5; border-radius: 4px; }
+    ::-webkit-scrollbar-thumb:hover { background: #8E9C8B; }
+  </style>
+<style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.fixed{position:fixed}.absolute{position:absolute}.relative{position:relative}.sticky{position:sticky}.inset-0{inset:0px}.bottom-4{bottom:1rem}.left-0{left:0px}.left-2\.5{left:0.625rem}.left-4{left:1rem}.right-4{right:1rem}.top-0{top:0px}.top-1\/2{top:50%}.z-30{z-index:30}.z-40{z-index:40}.z-50{z-index:50}.order-3{order:3}.order-4{order:4}.mx-auto{margin-left:auto;margin-right:auto}.mb-1{margin-bottom:0.25rem}.mb-1\.5{margin-bottom:0.375rem}.mb-2\.5{margin-bottom:0.625rem}.mb-3{margin-bottom:0.75rem}.ml-1{margin-left:0.25rem}.mt-0\.5{margin-top:0.125rem}.mt-1{margin-top:0.25rem}.mt-3{margin-top:0.75rem}.block{display:block}.flex{display:flex}.inline-flex{display:inline-flex}.grid{display:grid}.hidden{display:none}.h-2{height:0.5rem}.h-2\.5{height:0.625rem}.h-4{height:1rem}.h-44{height:11rem}.h-7{height:1.75rem}.h-8{height:2rem}.h-9{height:2.25rem}.h-screen{height:100vh}.max-h-\[90vh\]{max-height:90vh}.max-h-\[92vh\]{max-height:92vh}.min-h-screen{min-height:100vh}.w-2{width:0.5rem}.w-2\.5{width:0.625rem}.w-4{width:1rem}.w-64{width:16rem}.w-7{width:1.75rem}.w-8{width:2rem}.w-9{width:2.25rem}.w-full{width:100%}.min-w-0{min-width:0px}.min-w-\[440px\]{min-width:440px}.min-w-\[620px\]{min-width:620px}.min-w-\[640px\]{min-width:640px}.max-w-2xl{max-width:42rem}.max-w-\[1600px\]{max-width:1600px}.max-w-xl{max-width:36rem}.flex-1{flex:1 1 0%}.shrink-0{flex-shrink:0}.border-collapse{border-collapse:collapse}.-translate-x-full{--tw-translate-x:-100%;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.-translate-y-1\/2{--tw-translate-y:-50%;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.transform{transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.cursor-pointer{cursor:pointer}.select-none{-webkit-user-select:none;user-select:none}.grid-cols-1{grid-template-columns:repeat(1, minmax(0, 1fr))}.grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.grid-cols-8{grid-template-columns:repeat(8, minmax(0, 1fr))}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-start{align-items:flex-start}.items-end{align-items:flex-end}.items-center{align-items:center}.justify-end{justify-content:flex-end}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-1\.5{gap:0.375rem}.gap-2{gap:0.5rem}.gap-2\.5{gap:0.625rem}.gap-3{gap:0.75rem}.gap-3\.5{gap:0.875rem}.gap-4{gap:1rem}.space-y-1 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.25rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.25rem * var(--tw-space-y-reverse))}.space-y-2 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.5rem * var(--tw-space-y-reverse))}.space-y-2\.5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.625rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.625rem * var(--tw-space-y-reverse))}.space-y-3 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.75rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.75rem * var(--tw-space-y-reverse))}.space-y-3\.5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.875rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.875rem * var(--tw-space-y-reverse))}.space-y-4 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem * var(--tw-space-y-reverse))}.divide-y > :not([hidden]) ~ :not([hidden]){--tw-divide-y-reverse:0;border-top-width:calc(1px * calc(1 - var(--tw-divide-y-reverse)));border-bottom-width:calc(1px * var(--tw-divide-y-reverse))}.divide-\[\#EAECE8\] > :not([hidden]) ~ :not([hidden]){--tw-divide-opacity:1;border-color:rgb(234 236 232 / var(--tw-divide-opacity, 1))}.self-start{align-self:flex-start}.overflow-hidden{overflow:hidden}.overflow-x-auto{overflow-x:auto}.overflow-y-auto{overflow-y:auto}.overflow-x-hidden{overflow-x:hidden}.truncate{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.whitespace-nowrap{white-space:nowrap}.rounded{border-radius:0.25rem}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:0.5rem}.rounded-md{border-radius:0.375rem}.rounded-xl{border-radius:0.75rem}.border{border-width:1px}.border-b{border-bottom-width:1px}.border-l{border-left-width:1px}.border-t{border-top-width:1px}.border-\[\#243828\]{--tw-border-opacity:1;border-color:rgb(36 56 40 / var(--tw-border-opacity, 1))}.border-\[\#2D4732\]{--tw-border-opacity:1;border-color:rgb(45 71 50 / var(--tw-border-opacity, 1))}.border-\[\#4E6E1E\]{--tw-border-opacity:1;border-color:rgb(78 110 30 / var(--tw-border-opacity, 1))}.border-\[\#C3D6A4\]{--tw-border-opacity:1;border-color:rgb(195 214 164 / var(--tw-border-opacity, 1))}.border-\[\#D4E2C3\]{--tw-border-opacity:1;border-color:rgb(212 226 195 / var(--tw-border-opacity, 1))}.border-\[\#DCE0D8\]{--tw-border-opacity:1;border-color:rgb(220 224 216 / var(--tw-border-opacity, 1))}.border-\[\#EAECE8\]{--tw-border-opacity:1;border-color:rgb(234 236 232 / var(--tw-border-opacity, 1))}.border-amber-300{--tw-border-opacity:1;border-color:rgb(252 211 77 / var(--tw-border-opacity, 1))}.border-red-200{--tw-border-opacity:1;border-color:rgb(254 202 202 / var(--tw-border-opacity, 1))}.bg-\[\#101B12\]{--tw-bg-opacity:1;background-color:rgb(16 27 18 / var(--tw-bg-opacity, 1))}.bg-\[\#142217\]{--tw-bg-opacity:1;background-color:rgb(20 34 23 / var(--tw-bg-opacity, 1))}.bg-\[\#213725\]{--tw-bg-opacity:1;background-color:rgb(33 55 37 / var(--tw-bg-opacity, 1))}.bg-\[\#2B4723\]{--tw-bg-opacity:1;background-color:rgb(43 71 35 / var(--tw-bg-opacity, 1))}.bg-\[\#4E6E1E\]{--tw-bg-opacity:1;background-color:rgb(78 110 30 / var(--tw-bg-opacity, 1))}.bg-\[\#7F1D1D\]{--tw-bg-opacity:1;background-color:rgb(127 29 29 / var(--tw-bg-opacity, 1))}.bg-\[\#B91C1C\]{--tw-bg-opacity:1;background-color:rgb(185 28 28 / var(--tw-bg-opacity, 1))}.bg-\[\#EBF2DF\]{--tw-bg-opacity:1;background-color:rgb(235 242 223 / var(--tw-bg-opacity, 1))}.bg-\[\#F3F5F2\]{--tw-bg-opacity:1;background-color:rgb(243 245 242 / var(--tw-bg-opacity, 1))}.bg-\[\#F5F8F1\]{--tw-bg-opacity:1;background-color:rgb(245 248 241 / var(--tw-bg-opacity, 1))}.bg-\[\#F7F8F6\]{--tw-bg-opacity:1;background-color:rgb(247 248 246 / var(--tw-bg-opacity, 1))}.bg-\[\#F8F9F7\]{--tw-bg-opacity:1;background-color:rgb(248 249 247 / var(--tw-bg-opacity, 1))}.bg-\[\#FAFBF9\]{--tw-bg-opacity:1;background-color:rgb(250 251 249 / var(--tw-bg-opacity, 1))}.bg-amber-400{--tw-bg-opacity:1;background-color:rgb(251 191 36 / var(--tw-bg-opacity, 1))}.bg-amber-50{--tw-bg-opacity:1;background-color:rgb(255 251 235 / var(--tw-bg-opacity, 1))}.bg-black\/50{background-color:rgb(0 0 0 / 0.5)}.bg-black\/60{background-color:rgb(0 0 0 / 0.6)}.bg-red-50{--tw-bg-opacity:1;background-color:rgb(254 242 242 / var(--tw-bg-opacity, 1))}.bg-red-600{--tw-bg-opacity:1;background-color:rgb(220 38 38 / var(--tw-bg-opacity, 1))}.bg-red-900{--tw-bg-opacity:1;background-color:rgb(127 29 29 / var(--tw-bg-opacity, 1))}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.p-1{padding:0.25rem}.p-1\.5{padding:0.375rem}.p-2\.5{padding:0.625rem}.p-3{padding:0.75rem}.p-3\.5{padding:0.875rem}.p-4{padding:1rem}.px-1{padding-left:0.25rem;padding-right:0.25rem}.px-1\.5{padding-left:0.375rem;padding-right:0.375rem}.px-2{padding-left:0.5rem;padding-right:0.5rem}.px-2\.5{padding-left:0.625rem;padding-right:0.625rem}.px-3{padding-left:0.75rem;padding-right:0.75rem}.px-3\.5{padding-left:0.875rem;padding-right:0.875rem}.px-4{padding-left:1rem;padding-right:1rem}.py-0\.5{padding-top:0.125rem;padding-bottom:0.125rem}.py-1{padding-top:0.25rem;padding-bottom:0.25rem}.py-1\.5{padding-top:0.375rem;padding-bottom:0.375rem}.py-2{padding-top:0.5rem;padding-bottom:0.5rem}.py-2\.5{padding-top:0.625rem;padding-bottom:0.625rem}.py-3{padding-top:0.75rem;padding-bottom:0.75rem}.py-3\.5{padding-top:0.875rem;padding-bottom:0.875rem}.py-4{padding-top:1rem;padding-bottom:1rem}.pb-1{padding-bottom:0.25rem}.pl-2{padding-left:0.5rem}.pl-7{padding-left:1.75rem}.pr-3{padding-right:0.75rem}.pt-2{padding-top:0.5rem}.pt-2\.5{padding-top:0.625rem}.pt-5{padding-top:1.25rem}.text-left{text-align:left}.text-center{text-align:center}.text-right{text-align:right}.text-\[10px\]{font-size:10px}.text-\[11px\]{font-size:11px}.text-\[9px\]{font-size:9px}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:0.875rem;line-height:1.25rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.text-xs{font-size:0.75rem;line-height:1rem}.font-bold{font-weight:700}.font-extrabold{font-weight:800}.font-medium{font-weight:500}.font-semibold{font-weight:600}.uppercase{text-transform:uppercase}.leading-none{line-height:1}.leading-relaxed{line-height:1.625}.leading-snug{line-height:1.375}.leading-tight{line-height:1.25}.tracking-tight{letter-spacing:-0.025em}.tracking-wider{letter-spacing:0.05em}.text-\[\#1A241B\]{--tw-text-opacity:1;color:rgb(26 36 27 / var(--tw-text-opacity, 1))}.text-\[\#2A3B1C\]{--tw-text-opacity:1;color:rgb(42 59 28 / var(--tw-text-opacity, 1))}.text-\[\#374138\]{--tw-text-opacity:1;color:rgb(55 65 56 / var(--tw-text-opacity, 1))}.text-\[\#3B5416\]{--tw-text-opacity:1;color:rgb(59 84 22 / var(--tw-text-opacity, 1))}.text-\[\#4E6E1E\]{--tw-text-opacity:1;color:rgb(78 110 30 / var(--tw-text-opacity, 1))}.text-\[\#5E695F\]{--tw-text-opacity:1;color:rgb(94 105 95 / var(--tw-text-opacity, 1))}.text-\[\#6E8572\]{--tw-text-opacity:1;color:rgb(110 133 114 / var(--tw-text-opacity, 1))}.text-\[\#8CE043\]{--tw-text-opacity:1;color:rgb(140 224 67 / var(--tw-text-opacity, 1))}.text-\[\#8FA392\]{--tw-text-opacity:1;color:rgb(143 163 146 / var(--tw-text-opacity, 1))}.text-\[\#9BB09E\]{--tw-text-opacity:1;color:rgb(155 176 158 / var(--tw-text-opacity, 1))}.text-\[\#A7E86B\]{--tw-text-opacity:1;color:rgb(167 232 107 / var(--tw-text-opacity, 1))}.text-\[\#B45309\]{--tw-text-opacity:1;color:rgb(180 83 9 / var(--tw-text-opacity, 1))}.text-\[\#B91C1C\]{--tw-text-opacity:1;color:rgb(185 28 28 / var(--tw-text-opacity, 1))}.text-amber-600{--tw-text-opacity:1;color:rgb(217 119 6 / var(--tw-text-opacity, 1))}.text-amber-800{--tw-text-opacity:1;color:rgb(146 64 14 / var(--tw-text-opacity, 1))}.text-blue-600{--tw-text-opacity:1;color:rgb(37 99 235 / var(--tw-text-opacity, 1))}.text-gray-300{--tw-text-opacity:1;color:rgb(209 213 219 / var(--tw-text-opacity, 1))}.text-red-100{--tw-text-opacity:1;color:rgb(254 226 226 / var(--tw-text-opacity, 1))}.text-red-200{--tw-text-opacity:1;color:rgb(254 202 202 / var(--tw-text-opacity, 1))}.text-red-600{--tw-text-opacity:1;color:rgb(220 38 38 / var(--tw-text-opacity, 1))}.text-red-700{--tw-text-opacity:1;color:rgb(185 28 28 / var(--tw-text-opacity, 1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.underline{-webkit-text-decoration-line:underline;text-decoration-line:underline}.shadow-2xl{--tw-shadow:0 25px 50px -12px rgb(0 0 0 / 0.25);--tw-shadow-colored:0 25px 50px -12px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-sm{--tw-shadow:0 1px 2px 0 rgb(0 0 0 / 0.05);--tw-shadow-colored:0 1px 2px 0 var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-xl{--tw-shadow:0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 20px 25px -5px var(--tw-shadow-color), 0 8px 10px -6px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.backdrop-blur-\[1px\]{--tw-backdrop-blur:blur(1px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.transition{transition-property:color, background-color, border-color, fill, stroke, opacity, box-shadow, transform, filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-transform{transition-property:transform;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.duration-200{transition-duration:200ms}.ease-in-out{transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1)}.hover\:bg-\[\#1F3323\]:hover{--tw-bg-opacity:1;background-color:rgb(31 51 35 / var(--tw-bg-opacity, 1))}.hover\:bg-\[\#3B5416\]:hover{--tw-bg-opacity:1;background-color:rgb(59 84 22 / var(--tw-bg-opacity, 1))}.hover\:bg-\[\#DCE8C8\]:hover{--tw-bg-opacity:1;background-color:rgb(220 232 200 / var(--tw-bg-opacity, 1))}.hover\:bg-amber-100:hover{--tw-bg-opacity:1;background-color:rgb(254 243 199 / var(--tw-bg-opacity, 1))}.hover\:bg-amber-50:hover{--tw-bg-opacity:1;background-color:rgb(255 251 235 / var(--tw-bg-opacity, 1))}.hover\:bg-blue-50:hover{--tw-bg-opacity:1;background-color:rgb(239 246 255 / var(--tw-bg-opacity, 1))}.hover\:bg-emerald-50:hover{--tw-bg-opacity:1;background-color:rgb(236 253 245 / var(--tw-bg-opacity, 1))}.hover\:bg-gray-100:hover{--tw-bg-opacity:1;background-color:rgb(243 244 246 / var(--tw-bg-opacity, 1))}.hover\:bg-gray-50:hover{--tw-bg-opacity:1;background-color:rgb(249 250 251 / var(--tw-bg-opacity, 1))}.hover\:bg-red-100:hover{--tw-bg-opacity:1;background-color:rgb(254 226 226 / var(--tw-bg-opacity, 1))}.hover\:bg-red-50:hover{--tw-bg-opacity:1;background-color:rgb(254 242 242 / var(--tw-bg-opacity, 1))}.hover\:bg-red-800:hover{--tw-bg-opacity:1;background-color:rgb(153 27 27 / var(--tw-bg-opacity, 1))}.hover\:text-white:hover{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.focus\:border-\[\#4E6E1E\]:focus{--tw-border-opacity:1;border-color:rgb(78 110 30 / var(--tw-border-opacity, 1))}.focus\:bg-white:focus{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.focus\:outline-none:focus{outline:2px solid transparent;outline-offset:2px}@media (min-width: 640px){.sm\:left-6{left:1.5rem}.sm\:right-auto{right:auto}.sm\:inline{display:inline}.sm\:w-auto{width:auto}.sm\:max-w-md{max-width:28rem}.sm\:flex-none{flex:none}.sm\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.sm\:grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}.sm\:grid-cols-4{grid-template-columns:repeat(4, minmax(0, 1fr))}.sm\:flex-row{flex-direction:row}.sm\:items-center{align-items:center}.sm\:justify-end{justify-content:flex-end}.sm\:gap-3{gap:0.75rem}.sm\:p-3\.5{padding:0.875rem}.sm\:p-4{padding:1rem}.sm\:p-5{padding:1.25rem}.sm\:p-6{padding:1.5rem}.sm\:px-5{padding-left:1.25rem;padding-right:1.25rem}.sm\:px-6{padding-left:1.5rem;padding-right:1.5rem}.sm\:py-1\.5{padding-top:0.375rem;padding-bottom:0.375rem}.sm\:text-\[10px\]{font-size:10px}.sm\:text-\[11px\]{font-size:11px}.sm\:text-base{font-size:1rem;line-height:1.5rem}.sm\:text-xl{font-size:1.25rem;line-height:1.75rem}}@media (min-width: 768px){.md\:block{display:block}.md\:hidden{display:none}.md\:grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}}@media (min-width: 1024px){.lg\:sticky{position:sticky}.lg\:order-2{order:2}.lg\:order-3{order:3}.lg\:col-span-5{grid-column:span 5 / span 5}.lg\:col-span-7{grid-column:span 7 / span 7}.lg\:flex{display:flex}.lg\:hidden{display:none}.lg\:w-72{width:18rem}.lg\:translate-x-0{--tw-translate-x:0px;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.lg\:grid-cols-12{grid-template-columns:repeat(12, minmax(0, 1fr))}.lg\:grid-cols-4{grid-template-columns:repeat(4, minmax(0, 1fr))}.lg\:grid-cols-6{grid-template-columns:repeat(6, minmax(0, 1fr))}.lg\:flex-row{flex-direction:row}}</style></head>
+<body class="min-h-screen flex flex-col lg:flex-row overflow-x-hidden">
+
+  <!-- OVERLAY MÓVIL PARA SIDEBAR -->
+  <div id="mobile-sidebar-backdrop" onclick="closeMobileSidebar()" class="fixed inset-0 bg-black/50 z-40 hidden lg:hidden backdrop-blur-[1px]"></div>
+
+  <!-- SIDEBAR CORPORATIVO CHS HEDGING (Fijo en escritorio, deslizable en móvil) -->
+  <aside id="app-sidebar" class="fixed lg:sticky top-0 left-0 z-50 h-screen w-64 shrink-0 bg-[#142217] text-white flex flex-col justify-between transform -translate-x-full lg:translate-x-0 transition-transform duration-200 ease-in-out select-none">
+    <div class="overflow-y-auto flex-1">
+      <!-- Logo & Brand -->
+      <div class="px-4 py-4 border-b border-[#243828] flex items-center justify-between">
+        <div class="flex items-center gap-2.5">
+          <div class="w-9 h-9 rounded-lg bg-[#2B4723] border border-[#4E6E1E] flex items-center justify-center font-extrabold text-xs tracking-wider text-[#A7E86B]">
+            CHS
+          </div>
+          <div>
+            <div class="text-sm font-bold tracking-tight text-white leading-tight">CHS Hedging</div>
+            <div class="text-[11px] text-[#8FA392] leading-tight">Futures Clearing &amp; Ops</div>
+          </div>
+        </div>
+        <button onclick="closeMobileSidebar()" class="lg:hidden text-[#9BB09E] hover:text-white p-1 text-lg leading-none cursor-pointer" aria-label="Cerrar menú">×</button>
+      </div>
+
+      <!-- Navegación -->
+      <nav class="py-3 text-xs space-y-4">
+        <div>
+          <div class="px-4 mb-1.5 text-[10px] font-bold uppercase tracking-wider text-[#6E8572]">INICIO</div>
+          <button id="nav-dashboard" onclick="switchView('dashboard')" class="nav-item nav-active w-full flex items-center justify-between px-4 py-2.5 text-left cursor-pointer">
+            <span class="flex items-center gap-2.5">
+              <span>⌂</span>
+              <span>Cuadro de mando</span>
+            </span>
+            <span id="badge-nav-breaks" class="px-1.5 py-0.5 text-[10px] font-bold rounded bg-[#7F1D1D] text-red-200 font-mono-num">62</span>
+          </button>
+        </div>
+
+        <div>
+          <div class="px-4 mb-1.5 text-[10px] font-bold uppercase tracking-wider text-[#6E8572]">MERCADO &amp; CLIENTES</div>
+          <button id="nav-contracts" onclick="switchView('contracts')" class="nav-item w-full flex items-center gap-2.5 px-4 py-2 text-left cursor-pointer">
+            <span>▤</span>
+            <span>Contratos y Specs</span>
+          </button>
+          <button id="nav-clients" onclick="switchView('clients')" class="nav-item w-full flex items-center justify-between px-4 py-2 text-left cursor-pointer">
+            <span class="flex items-center gap-2.5">
+              <span>☷</span>
+              <span>Clientes y Cuentas</span>
+            </span>
+            <span id="sidebar-clients-count" class="text-[10px] text-[#8FA392] font-mono-num">(37)</span>
+          </button>
+        </div>
+
+        <div>
+          <div class="px-4 mb-1.5 text-[10px] font-bold uppercase tracking-wider text-[#6E8572]">CLEARING &amp; OPERACIONES</div>
+          <button id="nav-intake" onclick="switchView('intake')" class="nav-item w-full flex items-center gap-2.5 px-4 py-2 text-left cursor-pointer">
+            <span>⇄</span>
+            <span>Captura ION / CME</span>
+          </button>
+          <button id="nav-positions" onclick="switchView('positions')" class="nav-item w-full flex items-center gap-2.5 px-4 py-2 text-left cursor-pointer">
+            <span>◷</span>
+            <span>Posiciones y Vencimientos</span>
+          </button>
+          <button id="nav-confirmations" onclick="switchView('confirmations')" class="nav-item w-full flex items-center gap-2.5 px-4 py-2 text-left cursor-pointer">
+            <span>✓</span>
+            <span>Confirmaciones y Facturas</span>
+          </button>
+        </div>
+
+        <div>
+          <div class="px-4 mb-1.5 text-[10px] font-bold uppercase tracking-wider text-[#6E8572]">ADMINISTRACIÓN</div>
+          <button id="nav-settlements" onclick="switchView('settlements')" class="nav-item w-full flex items-center gap-2.5 px-4 py-2 text-left cursor-pointer">
+            <span>$</span>
+            <span>Liquidaciones y Margen</span>
+          </button>
+          <button id="nav-costs" onclick="switchView('costs')" class="nav-item w-full flex items-center gap-2.5 px-4 py-2 text-left cursor-pointer">
+            <span>◔</span>
+            <span>Costes y Tarifas Clearing</span>
+          </button>
+        </div>
+
+        <div>
+          <div class="px-4 mb-1.5 text-[10px] font-bold uppercase tracking-wider text-[#6E8572]">CALIDAD &amp; AUDITORÍA</div>
+          <button id="nav-traceability" onclick="switchView('traceability')" class="nav-item w-full flex items-center gap-2.5 px-4 py-2 text-left cursor-pointer">
+            <span>⛨</span>
+            <span>Trazabilidad CFTC / NFA</span>
+          </button>
+        </div>
+      </nav>
+    </div>
+
+    <!-- Pie de Sidebar -->
+    <div class="p-3.5 border-t border-[#243828] bg-[#101B12] text-[11px] text-[#8FA392]">
+      <div class="flex items-center justify-between">
+        <span class="font-semibold text-white">FCM Clearing Desk</span>
+        <span class="px-1.5 py-0.5 rounded bg-[#213725] text-[#8CE043] text-[10px] font-mono-num">CFTC 1.31</span>
+      </div>
+      <div class="mt-1 text-[10px] text-[#6E8572]">ION Back Office ↔ CME Clearing</div>
+    </div>
+  </aside>
+
+  <!-- CONTENEDOR PRINCIPAL -->
+  <div class="flex-1 flex flex-col min-w-0">
+
+    <!-- TOPBAR SUPERIOR -->
+    <header class="sticky top-0 z-30 bg-white border-b border-[#DCE0D8] px-3.5 sm:px-6 py-2.5">
+      <div class="flex flex-wrap items-center justify-between gap-2.5">
+        <!-- Izquierda: Botón Hamburguesa (Móvil) + Breadcrumb -->
+        <div class="flex items-center gap-2.5 min-w-0">
+          <button onclick="openMobileSidebar()" class="lg:hidden p-1.5 rounded-md border border-[#DCE0D8] bg-[#F8F9F7] text-[#1A241B] hover:bg-gray-100 cursor-pointer" aria-label="Abrir menú">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"></path>
+            </svg>
+          </button>
+          <div class="text-xs text-[#5E695F] truncate">
+            <span class="font-semibold text-[#1A241B]">CHS Hedging</span>
+            <span class="hidden sm:inline"> / Inicio</span>
+            <span> / </span>
+            <span id="topbar-breadcrumb" class="font-semibold text-[#1A241B]">Cuadro de mando</span>
+          </div>
+        </div>
+
+        <!-- Perfil móvil compacto -->
+        <div class="flex lg:hidden items-center gap-2">
+          <div class="w-7 h-7 rounded-full bg-[#142217] text-white text-[11px] font-bold flex items-center justify-center">FA</div>
+        </div>
+
+        <!-- Centro: Buscador Global -->
+        <div class="w-full lg:w-72 order-3 lg:order-2">
+          <div class="relative">
+            <span class="absolute left-2.5 top-1/2 -translate-y-1/2 text-[#5E695F] text-xs">⌕</span>
+            <input id="global-search-input" type="text" oninput="handleGlobalSearch(this.value)" placeholder="Buscar operación, cliente, contrato..." class="w-full pl-7 pr-3 py-1.5 text-xs rounded-md border border-[#DCE0D8] bg-[#F7F8F6] focus:bg-white focus:outline-none focus:border-[#4E6E1E]">
+          </div>
+        </div>
+
+        <!-- Derecha: Botones de Acción + Perfil Desktop -->
+        <div class="flex items-center gap-2 w-full sm:w-auto order-4 lg:order-3 justify-between sm:justify-end">
+          <button onclick="openSheetsModal()" class="flex-1 sm:flex-none inline-flex items-center justify-center gap-1.5 px-3 py-1.5 rounded-md text-xs font-semibold bg-[#142217] hover:bg-[#1F3323] text-white cursor-pointer whitespace-nowrap">
+            <span id="sheets-status-dot" class="w-2 h-2 rounded-full bg-amber-400"></span>
+            <span id="sheets-btn-label">Conectar Sheets (60s)</span>
+          </button>
+
+          <button onclick="openAiModal()" class="flex-1 sm:flex-none px-3 py-1.5 rounded-md text-xs font-semibold bg-[#EBF2DF] hover:bg-[#DCE8C8] text-[#3B5416] border border-[#C3D6A4] cursor-pointer whitespace-nowrap">
+            + Asistente IA
+          </button>
+
+          <button onclick="exportFilteredCSV()" class="px-3 py-1.5 rounded-md text-xs font-semibold bg-[#4E6E1E] hover:bg-[#3B5416] text-white cursor-pointer whitespace-nowrap">
+            Exportar CSV
+          </button>
+
+          <div class="hidden lg:flex items-center gap-2 pl-2 ml-1 border-l border-[#DCE0D8]">
+            <div class="w-8 h-8 rounded-full bg-[#142217] text-white text-xs font-bold flex items-center justify-center">FA</div>
+            <div class="leading-tight">
+              <div class="text-xs font-bold text-[#1A241B]">Futures Analyst</div>
+              <div class="text-[10px] text-[#5E695F]">Inver Grove Heights, MN</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- ÁREA DE VISTAS -->
+    <main class="flex-1 p-3.5 sm:p-6 space-y-4 max-w-[1600px] w-full mx-auto">
+
+      <!-- ========================================================= -->
+      <!-- VISTA 1: CUADRO DE MANDO PRINCIPAL (DASHBOARD)            -->
+      <!-- ========================================================= -->
+      <section id="view-dashboard" class="space-y-4">
+        <!-- Encabezado y Acciones Rápidas -->
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div>
+            <h1 class="text-lg sm:text-xl font-extrabold text-[#1A241B] tracking-tight">Cuadro de mando · Clearing &amp; Conciliación</h1>
+            <p class="text-xs text-[#5E695F] mt-0.5">
+              Cruce diario ION Back Office vs. Cámara CME/CBOT/NYMEX · Última auditoría:
+              <strong id="audit-clock" class="text-[#1A241B] font-mono-num">--/--/----, --:--:--</strong>
+            </p>
+          </div>
+          <div class="flex flex-wrap items-center gap-2 w-full sm:w-auto">
+            <button onclick="openAuditModal('OP-0186')" class="flex-1 sm:flex-none px-3 py-2 sm:py-1.5 rounded-md text-xs font-semibold bg-[#EBF2DF] hover:bg-[#DCE8C8] text-[#3B5416] border border-[#C3D6A4] cursor-pointer text-center whitespace-nowrap">Inspeccionar OP-0186</button>
+            <button onclick="resetAllFilters()" class="px-3 py-2 sm:py-1.5 rounded-md text-xs font-medium bg-white hover:bg-gray-50 text-[#1A241B] border border-[#DCE0D8] cursor-pointer whitespace-nowrap">Limpiar filtros</button>
+            <button id="btn-run-reconcile" onclick="runReconciliation()" class="w-full sm:w-auto px-3.5 py-2 sm:py-1.5 rounded-md text-xs font-semibold bg-[#4E6E1E] hover:bg-[#3B5416] text-white shadow-sm cursor-pointer text-center whitespace-nowrap">Ejecutar cruce ahora</button>
+          </div>
+        </div>
+
+        <!-- 6 TARJETAS KPI SUPERIORES -->
+        <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-2.5 sm:gap-3">
+          <button onclick="applyKpiFilter('ALL', true)" id="kpi-card-ALL" class="kpi-card text-left p-3 sm:p-3.5 rounded-lg cursor-pointer">
+            <div class="text-[9px] sm:text-[10px] font-bold uppercase tracking-wider text-[#5E695F] leading-tight">OPERACIONES CONSOLIDADAS</div>
+            <div id="kpi-total-ops" class="text-lg sm:text-xl font-bold text-[#1A241B] mt-1 font-mono-num">505</div>
+            <div id="kpi-ops-sub" class="text-[10px] sm:text-[11px] text-[#5E695F] mt-0.5 leading-tight">500 ION · 495 Cámara CME</div>
+          </button>
+
+          <button onclick="applyKpiFilter('MATCH', true)" id="kpi-card-MATCH" class="kpi-card kpi-card-active text-left p-3 sm:p-3.5 rounded-lg cursor-pointer">
+            <div class="text-[9px] sm:text-[10px] font-bold uppercase tracking-wider text-[#5E695F] leading-tight">TASA DE MATCH AUTO</div>
+            <div id="kpi-match-rate" class="text-lg sm:text-xl font-bold text-[#4E6E1E] mt-1 font-mono-num">87,7 %</div>
+            <div id="kpi-match-sub" class="text-[10px] sm:text-[11px] text-[#4E6E1E] font-semibold mt-0.5 leading-tight">443 auto · 0 ajustadas</div>
+          </button>
+
+          <button onclick="applyKpiFilter('BREAKS', true)" id="kpi-card-BREAKS" class="kpi-card text-left p-3 sm:p-3.5 rounded-lg cursor-pointer">
+            <div class="text-[9px] sm:text-[10px] font-bold uppercase tracking-wider text-[#5E695F] leading-tight">TRADE BREAKS ABIERTOS</div>
+            <div id="kpi-breaks-count" class="text-lg sm:text-xl font-bold text-[#B91C1C] mt-1 font-mono-num">62</div>
+            <div id="kpi-breaks-open" class="text-[10px] sm:text-[11px] text-[#5E695F] mt-0.5 leading-tight">62 pendientes de cierre</div>
+          </button>
+
+          <button onclick="applyKpiFilter('HIGH', true)" id="kpi-card-HIGH" class="kpi-card text-left p-3 sm:p-3.5 rounded-lg cursor-pointer">
+            <div class="text-[9px] sm:text-[10px] font-bold uppercase tracking-wider text-[#5E695F] leading-tight">EXPOSICIÓN BRUTA (USD)</div>
+            <div id="kpi-gross-exp" class="text-lg sm:text-xl font-bold text-[#1A241B] mt-1 font-mono-num">$15,27 M</div>
+            <div class="text-[10px] sm:text-[11px] text-[#5E695F] mt-0.5 leading-tight">Riesgo abs. acumulado</div>
+          </button>
+
+          <button onclick="applyKpiFilter('MISSING', true)" id="kpi-card-MISSING" class="kpi-card text-left p-3 sm:p-3.5 rounded-lg cursor-pointer">
+            <div class="text-[9px] sm:text-[10px] font-bold uppercase tracking-wider text-[#5E695F] leading-tight">MISSING RECORDS</div>
+            <div id="kpi-missing-count" class="text-lg sm:text-xl font-bold text-[#B45309] mt-1 font-mono-num">15</div>
+            <div id="kpi-missing-sub" class="text-[10px] sm:text-[11px] text-[#5E695F] mt-0.5 leading-tight">10 solo ION · 5 solo CME</div>
+          </button>
+
+          <button onclick="applyKpiFilter('ALERTS', true)" id="kpi-card-ALERTS" class="kpi-card text-left p-3 sm:p-3.5 rounded-lg cursor-pointer">
+            <div class="text-[9px] sm:text-[10px] font-bold uppercase tracking-wider text-[#5E695F] leading-tight">ALERTAS ALTAS CFTC</div>
+            <div id="kpi-high-risk" class="text-lg sm:text-xl font-bold text-[#1A241B] mt-1 font-mono-num">30</div>
+            <div class="text-[10px] sm:text-[11px] text-[#5E695F] mt-0.5 leading-tight">≥$5.000 o huérfanos</div>
+          </button>
+        </div>
+
+        <!-- FILA CENTRAL: GRÁFICO INTERACTIVO POR CONTRATO + AVISOS REGULATORIOS -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-4">
+          <!-- Gráfico de barras por contrato -->
+          <div class="lg:col-span-7 panel-card rounded-lg p-3.5 sm:p-4 flex flex-col justify-between">
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+              <div>
+                <h2 class="text-sm font-bold text-[#1A241B]">Exposición bruta y Trade Breaks por contrato</h2>
+                <p class="text-[11px] text-[#5E695F]">Clic o toque en cualquier barra para filtrar la bandeja de Trade Breaks</p>
+              </div>
+              <span id="chart-selected-badge" class="px-2 py-0.5 text-[11px] font-semibold rounded bg-[#EBF2DF] text-[#3B5416]">8 contratos activos</span>
+            </div>
+
+            <div class="overflow-x-auto pb-1">
+              <div id="contract-bars-container" class="grid grid-cols-8 gap-2 items-end h-44 pt-5 px-1 min-w-[440px]"></div>
+            </div>
+
+            <div class="mt-3 pt-2.5 border-t border-[#EAECE8] flex flex-wrap items-center justify-between gap-2 text-[11px] text-[#5E695F]">
+              <span id="chart-top-impact">Mayor impacto: <strong class="text-[#1A241B]">CLF27</strong></span>
+              <span>Multiplicadores oficiales CME / CBOT / NYMEX</span>
+            </div>
+          </div>
+
+          <!-- Avisos regulatorios accionables -->
+          <div class="lg:col-span-5 panel-card rounded-lg p-3.5 sm:p-4 flex flex-col justify-between">
+            <div class="flex items-center justify-between mb-2.5">
+              <h2 class="text-sm font-bold text-[#1A241B]">Avisos regulatorios del día</h2>
+              <span class="text-[11px] text-[#5E695F]">Alertas accionables</span>
+            </div>
+            <div class="space-y-2">
+              <button onclick="applyAvisoFilter('Missing Record')" class="w-full text-left p-2.5 rounded-md bg-[#F8F9F7] hover:bg-red-50 border border-[#EAECE8] transition flex items-start gap-2.5 cursor-pointer">
+                <span class="text-red-600 font-bold text-xs mt-0.5">✕</span>
+                <div id="aviso-missing-text" class="text-xs leading-snug text-[#374138]">
+                  <strong class="text-[#1A241B]">Bloqueo CFTC Reg. 1.31:</strong> 15 operaciones huérfanas (Missing Record). Incluye <span class="underline font-semibold">OP-0501</span> de CLI-1012.
+                </div>
+              </button>
+
+              <button onclick="applyAvisoFilter('Quantity Mismatch')" class="w-full text-left p-2.5 rounded-md bg-[#F8F9F7] hover:bg-amber-50 border border-[#EAECE8] transition flex items-start gap-2.5 cursor-pointer">
+                <span class="text-amber-600 font-bold text-xs mt-0.5">▲</span>
+                <div id="aviso-qty-text" class="text-xs leading-snug text-[#374138]">
+                  <strong class="text-[#1A241B]">Descuadre de lotes:</strong> 15 Quantity Mismatch. Caso <span class="underline font-semibold">OP-0186</span> (42 vs 40 cts = +$43.550).
+                </div>
+              </button>
+
+              <button onclick="applyAvisoFilter('Price Break')" class="w-full text-left p-2.5 rounded-md bg-[#F8F9F7] hover:bg-blue-50 border border-[#EAECE8] transition flex items-start gap-2.5 cursor-pointer">
+                <span class="text-blue-600 font-bold text-xs mt-0.5">●</span>
+                <div id="aviso-price-text" class="text-xs leading-snug text-[#374138]">
+                  <strong class="text-[#1A241B]">Ajustes pendientes NFA 2-29:</strong> 17 Price Breaks y 15 Fee Discrepancies listos para asiento contable.
+                </div>
+              </button>
+
+              <button onclick="switchView('settlements')" class="w-full text-left p-2.5 rounded-md bg-[#F8F9F7] hover:bg-emerald-50 border border-[#EAECE8] transition flex items-start gap-2.5 cursor-pointer">
+                <span class="text-[#4E6E1E] font-bold text-xs mt-0.5">✓</span>
+                <div class="text-xs leading-snug text-[#374138]">
+                  <strong class="text-[#1A241B]">Liquidación de margen diaria:</strong> <span id="aviso-clients-count">37</span> cuentas activas con margen inicial estimado de <span id="aviso-margin-total">$32,05M</span>.
+                </div>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- BANDEJA DE TRADE BREAKS (TABLA EN DESKTOP + TARJETAS EN MÓVIL) -->
+        <div id="breaks-tray-section" class="panel-card rounded-lg overflow-hidden">
+          <div class="p-3.5 sm:p-4 bg-[#FAFBF9] border-b border-[#DCE0D8] space-y-3">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+              <div class="flex flex-wrap items-center gap-2">
+                <span class="w-2.5 h-2.5 rounded-full bg-red-600"></span>
+                <h2 class="text-sm font-bold text-[#1A241B]">Bandeja de Trade Breaks (Exclusivamente Discrepancias para Auditoría)</h2>
+                <span id="breaks-count-pill" class="px-2 py-0.5 rounded bg-[#142217] text-white text-[11px] font-semibold font-mono-num">Mostrando 15 de 62 breaks</span>
+              </div>
+              <div class="flex items-center justify-between sm:justify-end gap-3 text-xs">
+                <span>Exposición bruta filtrada: <strong id="filtered-gross-label" class="font-mono-num text-[#1A241B]">$15.273.050,95</strong></span>
+                <button onclick="toggleMobileFilters()" class="md:hidden px-2.5 py-1 rounded border border-[#DCE0D8] bg-white text-[11px] font-semibold text-[#1A241B] cursor-pointer">
+                  Filtros ▾
+                </button>
+              </div>
+            </div>
+
+            <!-- 6 Filtros Combinables -->
+            <div id="filters-grid" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-2.5">
+              <div>
+                <label class="block text-[10px] font-bold uppercase text-[#5E695F] mb-1">Nº OPERACIÓN</label>
+                <input id="filter-op" type="text" oninput="renderBreaksTable()" placeholder="Ej. OP-0186" class="w-full px-2.5 py-1.5 text-xs rounded border border-[#DCE0D8] bg-white focus:outline-none focus:border-[#4E6E1E]">
+              </div>
+              <div>
+                <label class="block text-[10px] font-bold uppercase text-[#5E695F] mb-1">CLIENTE</label>
+                <select id="filter-client" onchange="renderBreaksTable()" class="w-full px-2 py-1.5 text-xs rounded border border-[#DCE0D8] bg-white focus:outline-none focus:border-[#4E6E1E]">
+                  <option value="">Todos los clientes (37)</option>
+                </select>
+              </div>
+              <div>
+                <label class="block text-[10px] font-bold uppercase text-[#5E695F] mb-1">CONTRATO</label>
+                <select id="filter-contract" onchange="onContractSelectChange()" class="w-full px-2 py-1.5 text-xs rounded border border-[#DCE0D8] bg-white focus:outline-none focus:border-[#4E6E1E]">
+                  <option value="">Todos los contratos</option>
+                </select>
+              </div>
+              <div>
+                <label class="block text-[10px] font-bold uppercase text-[#5E695F] mb-1">REGLA / DISCREPANCIA</label>
+                <select id="filter-rule" onchange="renderBreaksTable()" class="w-full px-2 py-1.5 text-xs rounded border border-[#DCE0D8] bg-white focus:outline-none focus:border-[#4E6E1E]">
+                  <option value="">Todas las reglas</option>
+                  <option value="Missing Record">Missing Record</option>
+                  <option value="Quantity Mismatch">Quantity Mismatch</option>
+                  <option value="Price Break">Price Break</option>
+                  <option value="Fee Discrepancy">Fee Discrepancy</option>
+                </select>
+              </div>
+              <div>
+                <label class="block text-[10px] font-bold uppercase text-[#5E695F] mb-1">NIVEL DE RIESGO</label>
+                <select id="filter-risk" onchange="renderBreaksTable()" class="w-full px-2 py-1.5 text-xs rounded border border-[#DCE0D8] bg-white focus:outline-none focus:border-[#4E6E1E]">
+                  <option value="">Todos los niveles</option>
+                  <option value="Alto">Alto (CFTC 1.31)</option>
+                  <option value="Medio">Medio (CFTC 1.35)</option>
+                  <option value="Bajo">Bajo (NFA 2-29)</option>
+                </select>
+              </div>
+              <div>
+                <label class="block text-[10px] font-bold uppercase text-[#5E695F] mb-1">ESTADO RESOLUCIÓN</label>
+                <select id="filter-status" onchange="renderBreaksTable()" class="w-full px-2 py-1.5 text-xs rounded border border-[#DCE0D8] bg-white focus:outline-none focus:border-[#4E6E1E]">
+                  <option value="">Todos los estados</option>
+                  <option value="Abierto">Abierto</option>
+                  <option value="En investigación">En investigación</option>
+                  <option value="Escalado a Cámara">Escalado a Cámara</option>
+                  <option value="Resuelto - Ajustado">Resuelto - Ajustado</option>
+                </select>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tabla Escritorio (md y superior) -->
+          <div class="hidden md:block overflow-x-auto">
+            <table class="w-full text-left border-collapse text-xs">
+              <thead>
+                <tr class="bg-[#F3F5F2] border-b border-[#DCE0D8] text-[10px] font-bold uppercase tracking-wider text-[#5E695F]">
+                  <th class="py-2.5 px-3">ID OP</th>
+                  <th class="py-2.5 px-3">Cuenta</th>
+                  <th class="py-2.5 px-3">Contrato</th>
+                  <th class="py-2.5 px-3">Regla / Break</th>
+                  <th class="py-2.5 px-3">Detalle diferencia (ION vs CME)</th>
+                  <th class="py-2.5 px-3 text-right">Impacto Neto</th>
+                  <th class="py-2.5 px-3">Riesgo / Norma</th>
+                  <th class="py-2.5 px-3">Estado Resolución</th>
+                  <th class="py-2.5 px-3 text-right">Acción</th>
+                </tr>
+              </thead>
+              <tbody id="breaks-tbody" class="divide-y divide-[#EAECE8]"></tbody>
+            </table>
+          </div>
+
+          <!-- Tarjetas Táctiles Móvil (< md) -->
+          <div id="breaks-mobile-cards" class="md:hidden divide-y divide-[#EAECE8]"></div>
+
+          <!-- Pie de Paginación -->
+          <div class="px-4 py-3 bg-[#FAFBF9] border-t border-[#DCE0D8] flex flex-wrap items-center justify-between gap-2 text-xs text-[#5E695F]">
+            <span>443 operaciones conciliadas automáticamente ocultas de esta bandeja de excepción.</span>
+            <div class="flex items-center gap-1.5">
+              <span>Mostrar filas:</span>
+              <button onclick="setPageSize(15)" id="pg-15" class="px-2.5 py-1 rounded border border-[#4E6E1E] bg-[#EBF2DF] text-[#3B5416] font-semibold cursor-pointer">15</button>
+              <button onclick="setPageSize(30)" id="pg-30" class="px-2.5 py-1 rounded border border-[#DCE0D8] bg-white hover:bg-gray-50 cursor-pointer">30</button>
+              <button onclick="setPageSize(9999)" id="pg-all" class="px-2.5 py-1 rounded border border-[#DCE0D8] bg-white hover:bg-gray-50 cursor-pointer">Todos</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ========================================================= -->
+      <!-- VISTA 2: CONTRATOS Y ESPECIFICACIONES                     -->
+      <!-- ========================================================= -->
+      <section id="view-contracts" class="hidden space-y-4">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+          <div>
+            <h1 class="text-lg sm:text-xl font-extrabold text-[#1A241B]">Contratos y Especificaciones Oficiales (CME / CBOT / NYMEX)</h1>
+            <p class="text-xs text-[#5E695F]">Multiplicadores contractuales, tamaño de lote y márgenes iniciales exigidos por cámara.</p>
+          </div>
+          <button onclick="switchView('dashboard')" class="self-start px-3 py-1.5 rounded-md text-xs font-semibold bg-white border border-[#DCE0D8] hover:bg-gray-50 cursor-pointer">← Volver al Cuadro de mando</button>
+        </div>
+        <div id="contracts-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5"></div>
+      </section>
+
+      <!-- ========================================================= -->
+      <!-- VISTA 3: CLIENTES Y CUENTAS INSTITUCIONALES               -->
+      <!-- ========================================================= -->
+      <section id="view-clients" class="hidden space-y-4">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+          <div>
+            <h1 class="text-lg sm:text-xl font-extrabold text-[#1A241B]">Directorio de Clientes y Cuentas de Cobertura</h1>
+            <p class="text-xs text-[#5E695F]">Cooperativas agrícolas, elevadores de grano y comercializadoras energéticas activas en CHS Hedging.</p>
+          </div>
+          <button onclick="switchView('dashboard')" class="self-start px-3 py-1.5 rounded-md text-xs font-semibold bg-white border border-[#DCE0D8] hover:bg-gray-50 cursor-pointer">← Volver al Cuadro de mando</button>
+        </div>
+        <div class="panel-card rounded-lg overflow-x-auto">
+          <table class="w-full text-left text-xs border-collapse min-w-[640px]">
+            <thead>
+              <tr class="bg-[#F3F5F2] border-b border-[#DCE0D8] text-[10px] font-bold uppercase text-[#5E695F]">
+                <th class="py-2.5 px-3.5">Cuenta</th>
+                <th class="py-2.5 px-3.5">Razón Social</th>
+                <th class="py-2.5 px-3.5">Segmento</th>
+                <th class="py-2.5 px-3.5 text-right">Operaciones</th>
+                <th class="py-2.5 px-3.5 text-right">Trade Breaks</th>
+                <th class="py-2.5 px-3.5 text-right">Margen Inicial Est.</th>
+                <th class="py-2.5 px-3.5 text-right">Acción</th>
+              </tr>
+            </thead>
+            <tbody id="clients-tbody" class="divide-y divide-[#EAECE8]"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- ========================================================= -->
+      <!-- VISTA 4: CAPTURA PRE-CLEARING ION / CME                   -->
+      <!-- ========================================================= -->
+      <section id="view-intake" class="hidden space-y-4">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+          <div>
+            <h1 class="text-lg sm:text-xl font-extrabold text-[#1A241B]">Simulador Gateway Pre-Clearing ION ↔ Cámara CME</h1>
+            <p class="text-xs text-[#5E695F]">Inyecta una nueva operación conciliada o simula un Trade Break en vivo para validar las alertas CFTC/NFA.</p>
+          </div>
+          <button onclick="switchView('dashboard')" class="self-start px-3 py-1.5 rounded-md text-xs font-semibold bg-white border border-[#DCE0D8] hover:bg-gray-50 cursor-pointer">← Volver al Cuadro de mando</button>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-4">
+          <div class="lg:col-span-5 panel-card rounded-lg p-4 space-y-3 text-xs">
+            <h2 class="text-sm font-bold text-[#1A241B]">Captura de Ticket de Futuros</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              <div>
+                <label class="block font-semibold text-[#5E695F] mb-1">Cuenta Cliente</label>
+                <select id="term-client" onchange="recalcTerminal()" class="w-full border border-[#DCE0D8] rounded px-2.5 py-1.5 bg-white"></select>
+              </div>
+              <div>
+                <label class="block font-semibold text-[#5E695F] mb-1">Contrato</label>
+                <select id="term-contract" onchange="onTermContractChange()" class="w-full border border-[#DCE0D8] rounded px-2.5 py-1.5 bg-white"></select>
+              </div>
+              <div>
+                <label class="block font-semibold text-[#5E695F] mb-1">Cantidad ION (Lotes)</label>
+                <input id="term-qty" type="number" value="15" min="1" oninput="recalcTerminal()" class="w-full border border-[#DCE0D8] rounded px-2.5 py-1.5 font-mono-num">
+              </div>
+              <div>
+                <label class="block font-semibold text-[#5E695F] mb-1">Precio Ejecutado</label>
+                <input id="term-prc" type="number" step="0.01" value="435.50" oninput="recalcTerminal()" class="w-full border border-[#DCE0D8] rounded px-2.5 py-1.5 font-mono-num">
+              </div>
+            </div>
+            <div class="flex flex-col sm:flex-row gap-2 pt-2">
+              <button onclick="injectSimulatedTrade(false)" class="flex-1 px-3 py-2 rounded-md bg-[#4E6E1E] hover:bg-[#3B5416] text-white font-semibold cursor-pointer">Inyectar Match Exacto</button>
+              <button onclick="injectSimulatedTrade(true)" class="flex-1 px-3 py-2 rounded-md bg-[#B91C1C] hover:bg-red-800 text-white font-semibold cursor-pointer">Simular Quantity Break (+2 cts)</button>
+            </div>
+            <div id="term-feedback" class="text-[11px] text-[#3B5416] bg-[#EBF2DF] border border-[#C3D6A4] rounded px-3 py-2 font-medium">
+              Gateway listo: ajusta lotes o precio y presiona inyectar operación o simular Trade Break.
+            </div>
+          </div>
+
+          <div class="lg:col-span-7 panel-card rounded-lg p-4 space-y-3">
+            <h2 class="text-sm font-bold text-[#1A241B]">Desglose de Validación Pre-Clearing (Reglas NFA / CME)</h2>
+            <div id="term-preview-box" class="grid grid-cols-2 sm:grid-cols-4 gap-3 text-xs"></div>
+            <div class="p-3 rounded bg-[#F8F9F7] border border-[#EAECE8] text-xs text-[#5E695F] leading-relaxed">
+              Toda operación inyectada aquí recalcula automáticamente los 6 KPIs ejecutivos, el gráfico de exposición por contrato y la bandeja de auditoría CFTC Reg. 1.31.
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ========================================================= -->
+      <!-- VISTA 5: POSICIONES ABIERTAS Y VENCIMIENTOS               -->
+      <!-- ========================================================= -->
+      <section id="view-positions" class="hidden space-y-4">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+          <div>
+            <h1 class="text-lg sm:text-xl font-extrabold text-[#1A241B]">Posiciones Abiertas y Calendario First Notice Day (FND)</h1>
+            <p class="text-xs text-[#5E695F]">Consolidado de interés abierto en ION Back Office vs. Cámara de Compensación por vencimiento.</p>
+          </div>
+          <button onclick="switchView('dashboard')" class="self-start px-3 py-1.5 rounded-md text-xs font-semibold bg-white border border-[#DCE0D8] hover:bg-gray-50 cursor-pointer">← Volver al Cuadro de mando</button>
+        </div>
+        <div class="panel-card rounded-lg overflow-x-auto">
+          <table class="w-full text-left text-xs border-collapse min-w-[620px]">
+            <thead>
+              <tr class="bg-[#F3F5F2] border-b border-[#DCE0D8] text-[10px] font-bold uppercase text-[#5E695F]">
+                <th class="py-2.5 px-3.5">Ticker</th>
+                <th class="py-2.5 px-3.5">Subyacente</th>
+                <th class="py-2.5 px-3.5">First Notice Day</th>
+                <th class="py-2.5 px-3.5 text-right">Lotes ION</th>
+                <th class="py-2.5 px-3.5 text-right">Lotes CME</th>
+                <th class="py-2.5 px-3.5 text-right">Descuadre Lotes</th>
+                <th class="py-2.5 px-3.5 text-right">Nocional Bruto</th>
+              </tr>
+            </thead>
+            <tbody id="positions-tbody" class="divide-y divide-[#EAECE8]"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- ========================================================= -->
+      <!-- VISTA 6: CONFIRMACIONES Y FACTURAS                        -->
+      <!-- ========================================================= -->
+      <section id="view-confirmations" class="hidden space-y-4">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+          <div>
+            <h1 class="text-lg sm:text-xl font-extrabold text-[#1A241B]">Estados de Confirmación Diaria (Customer Trade Statements)</h1>
+            <p class="text-xs text-[#5E695F]">Control de envío de confirmaciones CFTC Reg. 1.33 bloqueadas por Trade Breaks críticos.</p>
+          </div>
+          <button onclick="switchView('dashboard')" class="self-start px-3 py-1.5 rounded-md text-xs font-semibold bg-white border border-[#DCE0D8] hover:bg-gray-50 cursor-pointer">← Volver al Cuadro de mando</button>
+        </div>
+        <div id="confirmations-grid" class="grid grid-cols-1 md:grid-cols-3 gap-4"></div>
+      </section>
+
+      <!-- ========================================================= -->
+      <!-- VISTA 7: LIQUIDACIONES Y MARGEN                           -->
+      <!-- ========================================================= -->
+      <section id="view-settlements" class="hidden space-y-4">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+          <div>
+            <h1 class="text-lg sm:text-xl font-extrabold text-[#1A241B]">Liquidaciones Diarias y Requerimientos de Margen Inicial / Variación</h1>
+            <p class="text-xs text-[#5E695F]">Supervisión de cuentas segregadas CFTC Reg. 1.20 y llamadas de margen (Margin Calls).</p>
+          </div>
+          <button onclick="switchView('dashboard')" class="self-start px-3 py-1.5 rounded-md text-xs font-semibold bg-white border border-[#DCE0D8] hover:bg-gray-50 cursor-pointer">← Volver al Cuadro de mando</button>
+        </div>
+        <div class="panel-card rounded-lg overflow-x-auto">
+          <table class="w-full text-left text-xs border-collapse min-w-[640px]">
+            <thead>
+              <tr class="bg-[#F3F5F2] border-b border-[#DCE0D8] text-[10px] font-bold uppercase text-[#5E695F]">
+                <th class="py-2.5 px-3.5">Cuenta</th>
+                <th class="py-2.5 px-3.5">Cliente</th>
+                <th class="py-2.5 px-3.5 text-right">Lotes Activos</th>
+                <th class="py-2.5 px-3.5 text-right">Margen Inicial CME</th>
+                <th class="py-2.5 px-3.5 text-right">Impacto Breaks</th>
+                <th class="py-2.5 px-3.5">Estado Margen</th>
+              </tr>
+            </thead>
+            <tbody id="settlements-tbody" class="divide-y divide-[#EAECE8]"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- ========================================================= -->
+      <!-- VISTA 8: COSTES Y TARIFAS CLEARING                        -->
+      <!-- ========================================================= -->
+      <section id="view-costs" class="hidden space-y-4">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+          <div>
+            <h1 class="text-lg sm:text-xl font-extrabold text-[#1A241B]">Auditoría de Comisiones y Tarifas de Cámara (Fee Discrepancies)</h1>
+            <p class="text-xs text-[#5E695F]">Comparativa entre comisiones cobradas en ION Back Office y cargos reportados por CME Clearing.</p>
+          </div>
+          <button onclick="switchView('dashboard')" class="self-start px-3 py-1.5 rounded-md text-xs font-semibold bg-white border border-[#DCE0D8] hover:bg-gray-50 cursor-pointer">← Volver al Cuadro de mando</button>
+        </div>
+        <div id="costs-summary" class="grid grid-cols-1 sm:grid-cols-3 gap-3.5"></div>
+      </section>
+
+      <!-- ========================================================= -->
+      <!-- VISTA 9: TRAZABILIDAD CFTC / NFA (AUDIT TRAIL)            -->
+      <!-- ========================================================= -->
+      <section id="view-traceability" class="hidden space-y-4">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+          <div>
+            <h1 class="text-lg sm:text-xl font-extrabold text-[#1A241B]">Bitácora Inmutable de Auditoría CFTC Reg. 1.31 / NFA Compliance</h1>
+            <p class="text-xs text-[#5E695F]">Registro cronológico de cambios de estado, ajustes contables y sincronizaciones ejecutadas.</p>
+          </div>
+          <button onclick="switchView('dashboard')" class="self-start px-3 py-1.5 rounded-md text-xs font-semibold bg-white border border-[#DCE0D8] hover:bg-gray-50 cursor-pointer">← Volver al Cuadro de mando</button>
+        </div>
+        <div class="panel-card rounded-lg p-4">
+          <div id="audit-log-list" class="space-y-2.5 text-xs"></div>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <!-- ========================================================= -->
+  <!-- MODAL 1: CONEXIÓN EN VIVO CON GOOGLE SHEETS (AUTO-SYNC)   -->
+  <!-- ========================================================= -->
+  <div id="sheets-modal" class="fixed inset-0 z-50 hidden bg-black/60 backdrop-blur-[1px] flex items-center justify-center p-3 sm:p-4">
+    <div class="bg-white rounded-xl shadow-2xl max-w-2xl w-full overflow-hidden border border-[#DCE0D8] max-h-[92vh] flex flex-col">
+      <div class="bg-[#142217] text-white px-4 sm:px-5 py-3.5 flex items-center justify-between">
+        <div>
+          <span class="px-2 py-0.5 text-[10px] font-bold uppercase rounded bg-[#2B4723] text-[#8CE043]">Nivel 2 · Integración en Tiempo Real</span>
+          <h3 class="text-sm sm:text-base font-bold mt-1">Conexión en Vivo con Google Sheets (Auto-Sync 60s)</h3>
+        </div>
+        <button onclick="closeSheetsModal()" class="text-gray-300 hover:text-white text-xl leading-none cursor-pointer">×</button>
+      </div>
+
+      <div class="p-4 sm:p-5 space-y-3.5 overflow-y-auto text-xs">
+        <div class="p-3 rounded-lg bg-[#F5F8F1] border border-[#D4E2C3] space-y-1 text-[#2A3B1C]">
+          <div class="font-bold text-[#3B5416]">¿Cómo conectar tus hojas sin bloqueos en PC ni teléfono?</div>
+          <div>1. En ambos archivos de Google Sheets (<strong>ION</strong> y <strong>Exchange/CME</strong>), abre <strong>Compartir → Cualquier persona con el enlace (Lector)</strong>.</div>
+          <div>2. Copia la <strong>URL normal de la barra de direcciones</strong> de cada archivo (con <code>/spreadsheets/d/ID/...</code>) y pégala abajo.</div>
+          <div>3. Pulsa <strong>Guardar y Sincronizar Ahora</strong>. Si vas a compartir el HTML, usa <strong>Descargar HTML preconfigurado</strong>.</div>
+        </div>
+
+        <div>
+          <label class="block font-bold text-[#1A241B] mb-1">1. URL Google Sheets — Sistema Interno (ION Back Office)</label>
+          <input id="input-ion-url" type="url" placeholder="https://docs.google.com/spreadsheets/d/1ABC.../edit#gid=0" class="w-full px-3 py-2 rounded-md border border-[#DCE0D8] text-xs font-mono-num focus:outline-none focus:border-[#4E6E1E]">
+          <div class="text-[11px] text-[#5E695F] mt-1">Columnas: ID_Operacion, Cuenta_Cliente, Contrato, Cantidad, Precio, Comision, Estado</div>
+        </div>
+
+        <div>
+          <label class="block font-bold text-[#1A241B] mb-1">2. URL Google Sheets — Cámara de Compensación (Exchange / CME)</label>
+          <input id="input-cme-url" type="url" placeholder="https://docs.google.com/spreadsheets/d/1XYZ.../edit#gid=0" class="w-full px-3 py-2 rounded-md border border-[#DCE0D8] text-xs font-mono-num focus:outline-none focus:border-[#4E6E1E]">
+          <div class="text-[11px] text-[#5E695F] mt-1">Columnas: ID_Operacion, Cuenta_Cliente, Contrato, Cantidad, Precio, Comision, Estado</div>
+        </div>
+
+        <div class="p-2.5 rounded bg-[#F8F9F7] border border-[#EAECE8] flex flex-wrap items-center justify-between gap-2 text-[11px]">
+          <span>Fuente activa: <strong id="sheets-source-label" class="text-[#1A241B]">Dataset Demo Local (505 operaciones)</strong></span>
+          <span id="sheets-last-sync-text" class="text-[#5E695F]">Sin sincronización externa</span>
+        </div>
+      </div>
+
+      <div class="px-4 sm:px-5 py-3 bg-[#FAFBF9] border-t border-[#DCE0D8] flex flex-wrap items-center justify-between gap-2">
+        <div class="flex flex-wrap items-center gap-2">
+          <button onclick="disconnectSheetsAndRestoreDemo()" class="px-3 py-1.5 rounded-md text-xs font-semibold bg-red-50 hover:bg-red-100 text-red-700 border border-red-200 cursor-pointer">Desconectar (Demo)</button>
+          <button onclick="downloadPreconfiguredHTML()" class="px-3 py-1.5 rounded-md text-xs font-semibold bg-[#EBF2DF] hover:bg-[#DCE8C8] text-[#3B5416] border border-[#C3D6A4] cursor-pointer">Descargar HTML preconfigurado</button>
+        </div>
+        <div class="flex items-center gap-2 w-full sm:w-auto justify-end">
+          <button onclick="saveAndSyncSheets()" class="flex-1 sm:flex-none px-4 py-1.5 rounded-md text-xs font-semibold bg-[#4E6E1E] hover:bg-[#3B5416] text-white cursor-pointer">Guardar y Sincronizar Ahora (60s)</button>
+          <button onclick="closeSheetsModal()" class="px-3 py-1.5 rounded-md text-xs font-medium bg-white border border-[#DCE0D8] hover:bg-gray-50 cursor-pointer">Cerrar</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================================================= -->
+  <!-- MODAL 2: INSPECCIÓN FORENSE ION VS CME (AUDITORÍA)        -->
+  <!-- ========================================================= -->
+  <div id="audit-modal" class="fixed inset-0 z-50 hidden bg-black/60 backdrop-blur-[1px] flex items-center justify-center p-3 sm:p-4">
+    <div class="bg-white rounded-xl shadow-2xl max-w-2xl w-full overflow-hidden border border-[#DCE0D8] max-h-[92vh] flex flex-col">
+      <div class="bg-[#142217] text-white px-4 sm:px-5 py-3.5 flex items-center justify-between">
+        <div>
+          <span id="modal-op-rule" class="px-2 py-0.5 text-[10px] font-bold uppercase rounded bg-red-900 text-red-100">Trade Break</span>
+          <h3 id="modal-op-title" class="text-sm sm:text-base font-bold mt-1">Inspección Forense OP-0186</h3>
+        </div>
+        <button onclick="closeAuditModal()" class="text-gray-300 hover:text-white text-xl leading-none cursor-pointer">×</button>
+      </div>
+      <div id="audit-modal-body" class="p-4 sm:p-5 space-y-4 overflow-y-auto text-xs"></div>
+      <div class="px-4 sm:px-5 py-3 bg-[#FAFBF9] border-t border-[#DCE0D8] flex flex-wrap items-center justify-between gap-2">
+        <div class="flex flex-wrap gap-2">
+          <button id="btn-modal-investigate" class="px-3 py-1.5 rounded-md text-xs font-semibold bg-amber-50 hover:bg-amber-100 text-amber-800 border border-amber-300 cursor-pointer">Marcar En Investigación</button>
+          <button id="btn-modal-resolve" class="px-3 py-1.5 rounded-md text-xs font-semibold bg-[#4E6E1E] hover:bg-[#3B5416] text-white cursor-pointer">Aprobar Ajuste Contable</button>
+        </div>
+        <button onclick="closeAuditModal()" class="px-3 py-1.5 rounded-md text-xs font-medium bg-white border border-[#DCE0D8] hover:bg-gray-50 cursor-pointer">Cerrar</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================================================= -->
+  <!-- MODAL 3: ASISTENTE IA DE CLEARING & COMPLIANCE            -->
+  <!-- ========================================================= -->
+  <div id="ai-modal" class="fixed inset-0 z-50 hidden bg-black/60 backdrop-blur-[1px] flex items-center justify-center p-3 sm:p-4">
+    <div class="bg-white rounded-xl shadow-2xl max-w-xl w-full overflow-hidden border border-[#DCE0D8] max-h-[90vh] flex flex-col">
+      <div class="bg-[#142217] text-white px-4 sm:px-5 py-3.5 flex items-center justify-between">
+        <div>
+          <span class="px-2 py-0.5 text-[10px] font-bold uppercase rounded bg-[#2B4723] text-[#8CE043]">Copiloto Operativo FCM</span>
+          <h3 class="text-sm sm:text-base font-bold mt-1">Asistente IA · Diagnóstico de Clearing CFTC/NFA</h3>
+        </div>
+        <button onclick="closeAiModal()" class="text-gray-300 hover:text-white text-xl leading-none cursor-pointer">×</button>
+      </div>
+      <div class="p-4 space-y-3 overflow-y-auto text-xs flex-1">
+        <div class="flex flex-wrap gap-1.5">
+          <button onclick="runAiPrompt('resumen')" class="px-2.5 py-1 rounded-full bg-[#EBF2DF] text-[#3B5416] font-semibold hover:bg-[#DCE8C8] cursor-pointer">Resumen ejecutivo cierre</button>
+          <button onclick="runAiPrompt('missing')" class="px-2.5 py-1 rounded-full bg-[#EBF2DF] text-[#3B5416] font-semibold hover:bg-[#DCE8C8] cursor-pointer">Priorizar Missing Records</button>
+          <button onclick="runAiPrompt('top5')" class="px-2.5 py-1 rounded-full bg-[#EBF2DF] text-[#3B5416] font-semibold hover:bg-[#DCE8C8] cursor-pointer">Top 5 mayor exposición USD</button>
+        </div>
+        <div id="ai-response-box" class="p-3.5 rounded-lg bg-[#F8F9F7] border border-[#DCE0D8] leading-relaxed text-[#1A241B] space-y-2"></div>
+      </div>
+      <div class="px-4 py-3 bg-[#FAFBF9] border-t border-[#DCE0D8] flex justify-end">
+        <button onclick="closeAiModal()" class="px-3.5 py-1.5 rounded-md text-xs font-medium bg-white border border-[#DCE0D8] hover:bg-gray-50 cursor-pointer">Cerrar</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- TOAST DE NOTIFICACIÓN -->
+  <div id="toast-box" class="fixed bottom-4 left-4 right-4 sm:left-6 sm:right-auto sm:max-w-md z-50 hidden bg-[#142217] text-white px-4 py-3 rounded-lg shadow-xl border border-[#2D4732] flex items-center gap-2.5 text-xs">
+    <span class="text-[#8CE043] font-bold">✓</span>
+    <span id="toast-msg">Operación completada.</span>
+  </div>
+
+<script>
+// Snapshot limpio antes de hidratar el DOM para que "Descargar HTML preconfigurado" genere un archivo 100% limpio
+const CLEAN_HTML_SNAPSHOT = document.documentElement.outerHTML;
+
+// =========================================================================
+// ESPECIFICACIONES OFICIALES CME / CBOT / NYMEX
+// =========================================================================
+const SPECS = {
+  ZCH27: { name: 'Corn Futures (Maíz)', exch: 'CBOT', mult: 50, unit: '5,000 bu (¢/bu)', margin: 1350, fnd: '2027-02-26', refPrice: 435.50 },
+  ZSH27: { name: 'Soybean Futures (Soja)', exch: 'CBOT', mult: 50, unit: '5,000 bu (¢/bu)', margin: 2650, fnd: '2027-02-26', refPrice: 1142.25 },
+  ZWH27: { name: 'Chicago SRW Wheat (Trigo)', exch: 'CBOT', mult: 50, unit: '5,000 bu (¢/bu)', margin: 1850, fnd: '2027-02-26', refPrice: 568.75 },
+  ZMH27: { name: 'Soybean Meal (Harina Soja)', exch: 'CBOT', mult: 100, unit: '100 short tons', margin: 2100, fnd: '2027-02-26', refPrice: 334.40 },
+  ZLH27: { name: 'Soybean Oil (Aceite Soja)', exch: 'CBOT', mult: 600, unit: '60,000 lbs', margin: 1950, fnd: '2027-02-26', refPrice: 46.80 },
+  CLF27: { name: 'WTI Crude Oil (Petróleo)', exch: 'NYMEX', mult: 1000, unit: '1,000 bbl', margin: 6200, fnd: '2026-12-21', refPrice: 71.40 },
+  NGF27: { name: 'Henry Hub Natural Gas', exch: 'NYMEX', mult: 10000, unit: '10,000 MMBtu', margin: 3900, fnd: '2026-12-28', refPrice: 3.18 },
+  ESH27: { name: 'E-mini S&P 500 Hedging', exch: 'CME', mult: 50, unit: '$50 × Index', margin: 13200, fnd: '2027-03-19', refPrice: 5890.00 }
+};
+
+const CLIENT_NAMES = [
+  'Midwest Grain Co-op', 'Dakota Ag Partners', 'Prairie State Elevators', 'Heartland Ethanol LLC',
+  'Minnesota Valley Producers', 'Red River Commodities', 'Iowa Corn Processors', 'Great Plains Milling',
+  'Northstar Energy Co-op', 'Riverbend Soy Crushers', 'Twin Cities Ag Hedging', 'Cenex Regional Terminal',
+  'Badgerland Dairy & Feed', 'Nebraskaland Grain', 'Sioux Empire Ag', 'Montana Wheat Growers',
+  'Kansas Frontier Co-op', 'Illinois River Barge Co.', 'Ohio Valley Grain', 'Delta Agribusiness',
+  'Pacific Northwest Export', 'Sunbelt Feeders LLC', 'High Plains Cattle Co.', 'Bluegrass Oilseed',
+  'Northern Tier Refining', 'Lakeshore Ag Services', 'harvest Ridge Co-op', 'Timberline Biofuels',
+  'Cedar Valley Farmers', 'Golden Triangle Grain', 'Keystone Energy Trading', 'Ozark Feed & Grain',
+  'tallgrass Prairie Co-op', 'Upper Mississippi Terminal', 'Wabash Valley Ag', 'Yellowstone Ranch Co-op',
+  'AgriSource Institutional'
+];
+
+// =========================================================================
+// GENERADOR DETERMINÍSTICO DEL DATASET CANÓNICO (505 OPS: 500 ION / 495 CME / 62 BREAKS)
+// =========================================================================
+function buildCanonicalDataset() {
+  const contracts = Object.keys(SPECS);
+  const rows = [];
+
+  // Formato de fila RAW_DATA:
+  // [0:id, 1:cli, 2:con, 3:mult, 4:regla, 5:diff, 6:neto, 7:bruto, 8:riesgo, 9:norma, 10:hora, 11:estadoRes,
+  //  12:ionQty, 13:ionPrc, 14:ionCom, 15:ionEst, 16:cmeQty, 17:cmePrc, 18:cmeCom, 19:cmeEst]
+
+  for (let i = 1; i <= 505; i++) {
+    const id = `OP-${String(i).padStart(4, '0')}`;
+    let cliIdx = (i * 7) % 37;
+    let cli = `CLI-${1001 + cliIdx}`;
+    let con = contracts[(i * 3) % contracts.length];
+
+    // Casos emblemáticos fijos para auditoría inmediata
+    if (i === 186) { cli = 'CLI-1004'; con = 'ZCH27'; }
+    if (i === 501) { cli = 'CLI-1012'; con = 'CLF27'; }
+
+    const spec = SPECS[con];
+    const mult = spec.mult;
+    const baseQty = 5 + ((i * 11) % 36);
+    const basePrc = Number((spec.refPrice * (0.985 + ((i % 9) * 0.0035))).toFixed(2));
+    const baseCom = Number((baseQty * 1.85).toFixed(2));
+    const hh = String(8 + (i % 9)).padStart(2, '0');
+    const mm = String((i * 13) % 60).padStart(2, '0');
+    const hora = `${hh}:${mm}`;
+
+    let ionQty = baseQty, ionPrc = basePrc, ionCom = baseCom, ionEst = 'Ejecutada';
+    let cmeQty = baseQty, cmePrc = basePrc, cmeCom = baseCom, cmeEst = 'Ejecutada';
+    let regla = 'Matched';
+    let diff = 'Sin diferencia';
+    let neto = 0;
+
+    if (i === 186) {
+      // OP-0186: 42 vs 40 cts en ZCH27 @ 435.50 = +$43,550.00
+      ionQty = 42; cmeQty = 40;
+      ionPrc = 435.50; cmePrc = 435.50;
+      ionCom = 77.70; cmeCom = 77.70;
+      regla = 'Quantity Mismatch';
+      diff = 'Cant: 42 vs 40 (+2 cts)';
+      neto = Number(((ionQty - cmeQty) * ionPrc * mult).toFixed(2));
+    } else if (i >= 491 && i <= 500) {
+      // 10 operaciones solo en ION (Missing en CME)
+      cmeQty = null; cmePrc = null; cmeCom = null; cmeEst = null;
+      const q = (i % 2 === 0) ? 12 : 8;
+      ionQty = q;
+      ionCom = Number((q * 1.85).toFixed(2));
+      regla = 'Missing Record';
+      diff = `Solo en ION (${ionQty} cts @ ${ionPrc})`;
+      neto = Number((ionQty * ionPrc * mult + ionCom).toFixed(2));
+    } else if (i >= 501 && i <= 505) {
+      // 5 operaciones solo en CME (Missing en ION), incluyendo OP-0501 de CLI-1012
+      ionQty = null; ionPrc = null; ionCom = null; ionEst = null;
+      const q = (i === 501) ? 18 : 9;
+      cmeQty = q;
+      cmeCom = Number((q * 1.85).toFixed(2));
+      regla = 'Missing Record';
+      diff = `Solo en Cámara (${cmeQty} cts @ ${cmePrc})`;
+      neto = Number((-(cmeQty * cmePrc * mult + cmeCom)).toFixed(2));
+    } else if (i >= 172 && i <= 185) {
+      // 14 Quantity Mismatch adicionales (+ OP-0186 = 15 Quantity Mismatch)
+      const delta = (i % 2 === 0) ? 3 : -2;
+      cmeQty = Math.max(1, ionQty - delta);
+      regla = 'Quantity Mismatch';
+      diff = `Cant: ${ionQty} vs ${cmeQty} (${delta > 0 ? '+' : ''}${delta} cts)`;
+      neto = Number(((ionQty - cmeQty) * ionPrc * mult).toFixed(2));
+    } else if (i >= 210 && i <= 226) {
+      // 17 Price Breaks
+      const tickDelta = (i % 2 === 0) ? 0.50 : -0.25;
+      cmePrc = Number((ionPrc - tickDelta).toFixed(2));
+      regla = 'Price Break';
+      diff = `Precio: ${ionPrc} vs ${cmePrc} (${tickDelta > 0 ? '+' : ''}${tickDelta.toFixed(2)})`;
+      neto = Number(((ionPrc - cmePrc) * ionQty * mult).toFixed(2));
+    } else if (i >= 310 && i <= 324) {
+      // 15 Fee Discrepancies
+      const feeDelta = (i % 2 === 0) ? 18.50 : -14.25;
+      cmeCom = Number((ionCom - feeDelta).toFixed(2));
+      regla = 'Fee Discrepancy';
+      diff = `Comisión: $${ionCom.toFixed(2)} vs $${cmeCom.toFixed(2)} (${feeDelta > 0 ? '+' : ''}$${feeDelta.toFixed(2)})`;
+      neto = Number((ionCom - cmeCom).toFixed(2));
+    }
+
+    const bruto = Number(Math.abs(neto).toFixed(2));
+    let riesgo = 'Nulo';
+    let norma = 'Conciliado';
+    if (regla === 'Missing Record' || bruto >= 5000) {
+      riesgo = 'Alto';
+      norma = 'CFTC Reg. 1.31 / NFA 2-10';
+    } else if (bruto >= 500) {
+      riesgo = 'Medio';
+      norma = 'CFTC Reg. 1.35 / NFA 2-36';
+    } else if (regla !== 'Matched') {
+      riesgo = 'Bajo';
+      norma = 'NFA Rule 2-29';
+    }
+
+    const estadoRes = regla === 'Matched' ? 'Conciliado' : 'Abierto';
+    rows.push([
+      id, cli, con, mult, regla, diff, neto, bruto, riesgo, norma, hora, estadoRes,
+      ionQty, ionPrc, ionCom, ionEst, cmeQty, cmePrc, cmeCom, cmeEst
+    ]);
+  }
+  return rows;
+}
+
+const DEMO_BACKUP = buildCanonicalDataset();
+let RAW_DATA = JSON.parse(JSON.stringify(DEMO_BACKUP));
+let CLIENT_STATS = [];
+let currentPageSize = 15;
+let AUDIT_LOGS = [
+  { ts: '08:00:12', actor: 'ION-CME Engine', action: 'Carga inicial de 500 registros ION Back Office y 495 registros Cámara CME Clearing.' },
+  { ts: '08:00:14', actor: 'Compliance Rulebook', action: 'Detección automática de 62 Trade Breaks bajo reglas CFTC Reg. 1.31 y NFA 2-29.' }
+];
+
+// =========================================================================
+// MOTOR LIVE GOOGLE SHEETS (SIN BLOQUEO CORS EN PC NI MÓVIL)
+// =========================================================================
+const EMBEDDED_ION_URL = "https://docs.google.com/spreadsheets/d/1h_kTushs0ImbNzHKatKHnQsU8Tv6TxFU-fPlhx7I0rc/edit?gid=0#gid=0";
+const EMBEDDED_CME_URL = "https://docs.google.com/spreadsheets/d/1xiRlZq3OJrU_wSNK2Vl-dbeVo-CRTtGIRB7qewgnSmM/edit?gid=1656440014#gid=1656440014";
+let sheetsSyncTimer = null;
+let sheetsCountdown = 60;
+let isSheetsConnected = false;
+const memStorage = {};
+
+function safeStorageGet(key) {
+  try {
+    return window.localStorage ? window.localStorage.getItem(key) : (memStorage[key] || null);
+  } catch (e) {
+    return memStorage[key] || null;
+  }
+}
+
+function safeStorageSet(key, val) {
+  memStorage[key] = val;
+  try {
+    if (window.localStorage) window.localStorage.setItem(key, val);
+  } catch (e) { /* visor aislado iOS/WhatsApp */ }
+}
+
+function safeStorageRemove(key) {
+  delete memStorage[key];
+  try {
+    if (window.localStorage) window.localStorage.removeItem(key);
+  } catch (e) {}
+}
+
+function getConfiguredUrls() {
+  return {
+    ionUrl: (safeStorageGet('chs_ion_csv_url') || EMBEDDED_ION_URL || '').trim(),
+    cmeUrl: (safeStorageGet('chs_cme_csv_url') || EMBEDDED_CME_URL || '').trim()
+  };
+}
+
+function parseLocaleNumber(raw) {
+  if (typeof raw === 'number') return isFinite(raw) ? raw : 0;
+  let s = String(raw || '').trim().replace(/[$€£\s]/g, '');
+  if (!s) return 0;
+  const lastComma = s.lastIndexOf(',');
+  const lastDot = s.lastIndexOf('.');
+  if (lastComma > -1 && lastDot > -1) {
+    if (lastComma > lastDot) {
+      s = s.replace(/\./g, '').replace(',', '.');
+    } else {
+      s = s.replace(/,/g, '');
+    }
+  } else if (lastComma > -1) {
+    s = s.replace(',', '.');
+  }
+  const n = parseFloat(s.replace(/[^0-9.-]/g, ''));
+  return isFinite(n) ? n : 0;
+}
+
+function parseCSVLine(line) {
+  const out = [];
+  let cur = '';
+  let inQuotes = false;
+  for (let i = 0; i < line.length; i++) {
+    const ch = line[i];
+    if (ch === '"') {
+      if (inQuotes && line[i + 1] === '"') {
+        cur += '"';
+        i++;
+      } else {
+        inQuotes = !inQuotes;
+      }
+    } else if (ch === ',' && !inQuotes) {
+      out.push(cur.trim());
+      cur = '';
+    } else {
+      cur += ch;
+    }
+  }
+  out.push(cur.trim());
+  return out;
+}
+
+function parseSheetCSV(csvText) {
+  const map = new Map();
+  const lines = csvText.split(/\r?\n/).filter(l => l.trim().length > 0);
+  if (lines.length < 2) return map;
+  for (let i = 1; i < lines.length; i++) {
+    const cols = parseCSVLine(lines[i]);
+    if (cols.length < 5) continue;
+    const id = String(cols[0] || '').toUpperCase().trim();
+    if (!id || id.includes('ID_OPERACION') || id.includes('ID DE OPER')) continue;
+    const cli = String(cols[1] || 'CLI-1001').trim();
+    const con = String(cols[2] || 'ZCH27').toUpperCase().trim();
+    const qty = parseLocaleNumber(cols[3]);
+    const prc = parseLocaleNumber(cols[4]);
+    const com = parseLocaleNumber(cols[5]);
+    const est = String(cols[6] || 'Ejecutada').trim();
+    map.set(id, { id, cli, con, qty, prc, com, est });
+  }
+  return map;
+}
+
+function extractGvizParams(sheetUrl) {
+  const gidMatch = sheetUrl.match(/[?&#]gid=(\d+)/);
+  const gid = gidMatch ? gidMatch[1] : null;
+  const stdMatch = sheetUrl.match(/\/spreadsheets\/d\/([a-zA-Z0-9-_]+)/);
+  if (stdMatch && stdMatch[1] !== 'e') {
+    return { type: 'gviz', docId: stdMatch[1], gid };
+  }
+  return { type: 'pub', url: sheetUrl, gid: gid || '0' };
+}
+
+function fetchViaGoogleGvizJSONP(docId, gid, label) {
+  return new Promise((resolve, reject) => {
+    const nonce = `${Date.now()}_${Math.floor(Math.random() * 100000)}`;
+    const cbName = `chsGvizCb_${gid || '0'}_${nonce}`;
+    const script = document.createElement('script');
+    const timeout = setTimeout(() => {
+      delete window[cbName];
+      script.remove();
+      reject(new Error(`Tiempo agotado al consultar ${label}`));
+    }, 12000);
+
+    window[cbName] = function(resp) {
+      clearTimeout(timeout);
+      delete window[cbName];
+      script.remove();
+      if (!resp || resp.status === 'error' || !resp.table) {
+        reject(new Error(`${label}: activa Compartir -> "Cualquier persona con el enlace (Lector)"`));
+        return;
+      }
+      const map = new Map();
+      (resp.table.rows || []).forEach(r => {
+        const c = r.c || [];
+        const getVal = (idx) => {
+          if (!c[idx]) return '';
+          if (c[idx].v !== null && c[idx].v !== undefined) return c[idx].v;
+          if (c[idx].f !== null && c[idx].f !== undefined) return c[idx].f;
+          return '';
+        };
+        const id = String(getVal(0)).toUpperCase().trim();
+        if (!id || id.includes('ID_OPERACION') || id.includes('ID DE OPER')) return;
+        const cli = String(getVal(1) || 'CLI-1001').trim();
+        const con = String(getVal(2) || 'ZCH27').toUpperCase().trim();
+        const qty = parseLocaleNumber(getVal(3));
+        const prc = parseLocaleNumber(getVal(4));
+        const com = parseLocaleNumber(getVal(5));
+        const est = String(getVal(6) || 'Ejecutada').trim();
+        map.set(id, { id, cli, con, qty, prc, com, est });
+      });
+      resolve(map);
+    };
+
+    script.onerror = () => {
+      clearTimeout(timeout);
+      delete window[cbName];
+      script.remove();
+      reject(new Error(`No se pudo leer ${label}. Verifica que Compartir esté en "Cualquier persona con el enlace"`));
+    };
+
+    const gidParam = gid !== null ? `&gid=${gid}` : '';
+    script.src = `https://docs.google.com/spreadsheets/d/${docId}/gviz/tq?tqx=out:json;responseHandler:${cbName}${gidParam}&headers=1&zx=${nonce}`;
+    document.head.appendChild(script);
+  });
+}
+
+async function fetchSheetMapUniversal(sheetUrl, label = 'Hoja') {
+  const info = extractGvizParams(sheetUrl);
+  const nonce = `${Date.now()}_${Math.random().toString(36).slice(2, 8)}`;
+
+  if (info.type === 'gviz') {
+    const gidParam = info.gid !== null ? `&gid=${info.gid}` : '';
+    if (window.location.protocol === 'http:' || window.location.protocol === 'https:') {
+      try {
+        const csvUrl = `https://docs.google.com/spreadsheets/d/${info.docId}/gviz/tq?tqx=out:csv${gidParam}&zx=${nonce}`;
+        const res = await fetch(csvUrl, { cache: 'no-store' });
+        if (res.ok) {
+          const txt = await res.text();
+          if (!txt.trim().startsWith('<!DOCTYPE') && !txt.trim().startsWith('<html')) {
+            const parsed = parseSheetCSV(txt);
+            if (parsed.size > 0) return parsed;
+          }
+        }
+      } catch (e) { /* fallback a JSONP */ }
+    }
+    return await fetchViaGoogleGvizJSONP(info.docId, info.gid, label);
+  }
+
+  const sep = sheetUrl.includes('?') ? '&' : '?';
+  const targetUrl = `${sheetUrl}${sep}zx=${nonce}`;
+  const candidates = [
+    targetUrl,
+    `https://corsproxy.io/?${encodeURIComponent(targetUrl)}`,
+    `https://api.codetabs.com/v1/proxy?quest=${encodeURIComponent(targetUrl)}`
+  ];
+  for (const u of candidates) {
+    try {
+      const res = await fetch(u, { cache: 'no-store' });
+      if (!res.ok) continue;
+      const txt = await res.text();
+      if (txt.trim().startsWith('<!DOCTYPE') || txt.trim().startsWith('<html')) continue;
+      const parsed = parseSheetCSV(txt);
+      if (parsed.size > 0) return parsed;
+    } catch (e) {}
+  }
+  throw new Error(`${label}: Bloqueo CORS en enlace /d/e/. Usa la URL normal de Compartir (/spreadsheets/d/ID/).`);
+}
+
+function reconcileMaps(ionMap, cmeMap) {
+  const allIds = [...new Set([...ionMap.keys(), ...cmeMap.keys()])].sort();
+  const prevRes = new Map(RAW_DATA.map(r => [r[0], r[11]]));
+  const out = [];
+
+  allIds.forEach(id => {
+    const ion = ionMap.get(id);
+    const cme = cmeMap.get(id);
+    const hasIon = !!ion;
+    const hasCme = !!cme;
+    const con = hasIon ? ion.con : cme.con;
+    const cli = hasIon ? ion.cli : cme.cli;
+    const spec = SPECS[con] || { name: con, mult: 50, margin: 2500 };
+    const mult = spec.mult;
+
+    let regla = 'Matched';
+    let diff = 'Sin diferencia';
+    let neto = 0;
+
+    if (!hasIon || !hasCme) {
+      regla = 'Missing Record';
+      if (!hasIon) {
+        diff = `Solo en Cámara (${cme.qty} cts @ ${cme.prc})`;
+        neto = Number((-(cme.qty * cme.prc * mult + cme.com)).toFixed(2));
+      } else {
+        diff = `Solo en ION (${ion.qty} cts @ ${ion.prc})`;
+        neto = Number((ion.qty * ion.prc * mult + ion.com).toFixed(2));
+      }
+    } else if (ion.con !== cme.con || ion.cli !== cme.cli) {
+      regla = 'Missing Record';
+      diff = ion.con !== cme.con ? `Contrato: ${ion.con} vs ${cme.con}` : `Cuenta: ${ion.cli} vs ${cme.cli}`;
+      const cmeMult = (SPECS[cme.con] || { mult: 50 }).mult;
+      neto = Number(((ion.qty * ion.prc * mult + ion.com) - (cme.qty * cme.prc * cmeMult + cme.com)).toFixed(2));
+    } else if (Math.abs(ion.qty - cme.qty) > 1e-6) {
+      regla = 'Quantity Mismatch';
+      const d = Number((ion.qty - cme.qty).toFixed(4));
+      diff = `Cant: ${ion.qty} vs ${cme.qty} (${d > 0 ? '+' : ''}${d} cts)`;
+      neto = Number(((ion.qty * ion.prc * mult + ion.com) - (cme.qty * cme.prc * mult + cme.com)).toFixed(2));
+    } else if (Math.abs(ion.prc - cme.prc) > 1e-6) {
+      regla = 'Price Break';
+      const d = Number((ion.prc - cme.prc).toFixed(4));
+      diff = `Precio: ${ion.prc} vs ${cme.prc} (${d > 0 ? '+' : ''}${d})`;
+      neto = Number(((ion.qty * ion.prc * mult + ion.com) - (cme.qty * cme.prc * mult + cme.com)).toFixed(2));
+    } else if (Math.abs(ion.com - cme.com) > 1e-6) {
+      regla = 'Fee Discrepancy';
+      const d = Number((ion.com - cme.com).toFixed(2));
+      diff = `Comisión: $${ion.com.toFixed(2)} vs $${cme.com.toFixed(2)} (${d > 0 ? '+' : ''}$${d.toFixed(2)})`;
+      neto = Number((ion.com - cme.com).toFixed(2));
+    } else if (ion.est.toLowerCase() !== cme.est.toLowerCase()) {
+      regla = 'Quantity Mismatch';
+      diff = `Estado: ${ion.est} vs ${cme.est}`;
+      const ia = ion.est.toLowerCase() !== 'cancelada' ? 1 : 0;
+      const ca = cme.est.toLowerCase() !== 'cancelada' ? 1 : 0;
+      neto = Number((((ia - ca) * ion.qty * ion.prc * mult) || 0).toFixed(2));
+    }
+
+    const bruto = Number(Math.abs(neto).toFixed(2));
+    let riesgo = 'Nulo';
+    let norma = 'Conciliado';
+    if (regla === 'Missing Record' || bruto >= 5000) {
+      riesgo = 'Alto';
+      norma = 'CFTC Reg. 1.31 / NFA 2-10';
+    } else if (bruto >= 500) {
+      riesgo = 'Medio';
+      norma = 'CFTC Reg. 1.35 / NFA 2-36';
+    } else if (regla !== 'Matched') {
+      riesgo = 'Bajo';
+      norma = 'NFA Rule 2-29';
+    }
+
+    const prevStatus = prevRes.get(id);
+    const estadoRes = regla === 'Matched'
+      ? 'Conciliado'
+      : (prevStatus && prevStatus !== 'Conciliado' ? prevStatus : 'Abierto');
+
+    out.push([
+      id, cli, con, mult, regla, diff, neto, bruto, riesgo, norma,
+      new Date().toTimeString().slice(0, 5), estadoRes,
+      hasIon ? ion.qty : null, hasIon ? ion.prc : null, hasIon ? ion.com : null, hasIon ? ion.est : null,
+      hasCme ? cme.qty : null, hasCme ? cme.prc : null, hasCme ? cme.com : null, hasCme ? cme.est : null
+    ]);
+  });
+
+  return out;
+}
+
+async function fetchAndSyncSheets(silent = false) {
+  const { ionUrl, cmeUrl } = getConfiguredUrls();
+  if (!ionUrl || !cmeUrl) return false;
+
+  const btn = document.getElementById('btn-run-reconcile');
+  if (btn) {
+    btn.textContent = 'Sincronizando Sheets...';
+    btn.disabled = true;
+  }
+
+  try {
+    const [ionMap, cmeMap] = await Promise.all([
+      fetchSheetMapUniversal(ionUrl, 'ION'),
+      fetchSheetMapUniversal(cmeUrl, 'Exchange/CME')
+    ]);
+
+    if (ionMap.size === 0 && cmeMap.size === 0) {
+      throw new Error('Las hojas están vacías o con formato inesperado');
+    }
+
+    RAW_DATA = reconcileMaps(ionMap, cmeMap);
+    rebuildClientStats();
+    refreshEntireUI();
+    updateClock();
+
+    const breaksCount = RAW_DATA.filter(r => r[4] !== 'Matched').length;
+    isSheetsConnected = true;
+    document.getElementById('sheets-status-dot').className = 'w-2 h-2 rounded-full bg-[#8CE043] animate-pulse';
+    document.getElementById('sheets-source-label').textContent = `Google Sheets en Vivo (${RAW_DATA.length} ops · ${breaksCount} breaks)`;
+    document.getElementById('sheets-last-sync-text').textContent = `Último sync: ${new Date().toLocaleTimeString('es-ES')}`;
+    addAuditLog('Google Sheets Sync', `Sincronización en vivo completada: ${RAW_DATA.length} operaciones consolidadas y ${breaksCount} Trade Breaks.`);
+    if (!silent) showToast(`Sheets sincronizado: ${RAW_DATA.length} ops · ${breaksCount} Trade Breaks detectados.`);
+    return true;
+  } catch (err) {
+    document.getElementById('sheets-status-dot').className = 'w-2 h-2 rounded-full bg-red-500';
+    showToast(`Error Sheets: ${err.message}`);
+    return false;
+  } finally {
+    if (btn) {
+      btn.textContent = 'Ejecutar cruce ahora';
+      btn.disabled = false;
+    }
+  }
+}
+
+function startSheetsAutoSyncLoop() {
+  clearInterval(sheetsSyncTimer);
+  sheetsCountdown = 60;
+  sheetsSyncTimer = setInterval(async () => {
+    sheetsCountdown--;
+    if (sheetsCountdown <= 0) {
+      sheetsCountdown = 60;
+      await fetchAndSyncSheets(true);
+    }
+    const lbl = document.getElementById('sheets-btn-label');
+    if (lbl && isSheetsConnected) {
+      lbl.textContent = `Sheets Live (${sheetsCountdown}s)`;
+    }
+  }, 1000);
+}
+
+function openSheetsModal() {
+  const { ionUrl, cmeUrl } = getConfiguredUrls();
+  document.getElementById('input-ion-url').value = ionUrl;
+  document.getElementById('input-cme-url').value = cmeUrl;
+  document.getElementById('sheets-modal').classList.remove('hidden');
+}
+
+function closeSheetsModal() {
+  document.getElementById('sheets-modal').classList.add('hidden');
+}
+
+async function saveAndSyncSheets() {
+  const ionUrl = document.getElementById('input-ion-url').value.trim();
+  const cmeUrl = document.getElementById('input-cme-url').value.trim();
+  if (!ionUrl || !cmeUrl) {
+    showToast('Pega ambas URLs de Google Sheets (ION y Exchange/CME).');
+    return;
+  }
+  safeStorageSet('chs_ion_csv_url', ionUrl);
+  safeStorageSet('chs_cme_csv_url', cmeUrl);
+  const ok = await fetchAndSyncSheets(false);
+  if (ok) {
+    document.getElementById('sheets-btn-label').textContent = 'Sheets Live (60s)';
+    closeSheetsModal();
+    startSheetsAutoSyncLoop();
+  }
+}
+
+function disconnectSheetsAndRestoreDemo() {
+  safeStorageRemove('chs_ion_csv_url');
+  safeStorageRemove('chs_cme_csv_url');
+  clearInterval(sheetsSyncTimer);
+  isSheetsConnected = false;
+  RAW_DATA = JSON.parse(JSON.stringify(DEMO_BACKUP));
+  rebuildClientStats();
+  refreshEntireUI();
+  updateClock();
+  document.getElementById('sheets-status-dot').className = 'w-2 h-2 rounded-full bg-amber-400';
+  document.getElementById('sheets-btn-label').textContent = 'Conectar Sheets (60s)';
+  document.getElementById('sheets-source-label').textContent = 'Dataset Demo Local (505 operaciones)';
+  document.getElementById('sheets-last-sync-text').textContent = 'Sin sincronización externa';
+  closeSheetsModal();
+  showToast('Restaurado dataset local de demostración (505 operaciones).');
+}
+
+function downloadPreconfiguredHTML() {
+  const ionUrl = (document.getElementById('input-ion-url').value.trim() || getConfiguredUrls().ionUrl);
+  const cmeUrl = (document.getElementById('input-cme-url').value.trim() || getConfiguredUrls().cmeUrl);
+  if (!ionUrl || !cmeUrl) {
+    showToast('Pega primero tus dos URLs de Google Sheets antes de descargar.');
+    return;
+  }
+  let cleanDoc = '<!DOCTYPE html>\n' + CLEAN_HTML_SNAPSHOT;
+  cleanDoc = cleanDoc.replace('const EMBEDDED_ION_URL = "";', `const EMBEDDED_ION_URL = ${JSON.stringify(ionUrl)};`);
+  cleanDoc = cleanDoc.replace('const EMBEDDED_CME_URL = "";', `const EMBEDDED_CME_URL = ${JSON.stringify(cmeUrl)};`);
+
+  const blob = new Blob([cleanDoc], { type: 'text/html;charset=utf-8' });
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = 'CHS_Hedging_Clearing_Live.html';
+  document.body.appendChild(a);
+  a.click();
+  a.remove();
+  showToast('HTML preconfigurado descargado con tus enlaces de Sheets integrados.');
+}
+
+// =========================================================================
+// FORMATEADORES Y CÁLCULOS DE ESTADÍSTICAS
+// =========================================================================
+function fmtUSD(n, signed = false) {
+  const abs = Math.abs(n).toLocaleString('es-ES', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  if (!signed) return `$${abs}`;
+  if (n > 0) return `+$${abs}`;
+  if (n < 0) return `-$${abs}`;
+  return `$0,00`;
+}
+
+function updateClock() {
+  const now = new Date();
+  const el = document.getElementById('audit-clock');
+  if (el) el.textContent = `${now.toLocaleDateString('es-ES')}, ${now.toLocaleTimeString('es-ES')}`;
+}
+
+function addAuditLog(actor, action) {
+  AUDIT_LOGS.unshift({ ts: new Date().toLocaleTimeString('es-ES'), actor, action });
+  renderTraceabilityView();
+}
+
+function rebuildClientStats() {
+  const map = new Map();
+  RAW_DATA.forEach(r => {
+    const cli = r[1];
+    if (!map.has(cli)) {
+      const num = parseInt(cli.replace(/\D/g, ''), 10) || 1001;
+      const idx = Math.max(0, (num - 1001) % CLIENT_NAMES.length);
+      const seg = idx % 3 === 0 ? 'Cooperativa Agrícola' : (idx % 3 === 1 ? 'Elevador / Procesador' : 'Energía & Biocombustibles');
+      map.set(cli, { id: cli, name: CLIENT_NAMES[idx], segment: seg, ops: 0, breaks: 0, lots: 0, margin: 0, breakGross: 0 });
+    }
+    const st = map.get(cli);
+    st.ops++;
+    if (r[4] !== 'Matched') {
+      st.breaks++;
+      st.breakGross += r[7];
+    }
+    const lots = r[12] !== null ? r[12] : (r[16] || 0);
+    const spec = SPECS[r[2]] || { margin: 2500 };
+    st.lots += lots;
+    st.margin += lots * spec.margin;
+  });
+  CLIENT_STATS = [...map.values()].sort((a, b) => a.id.localeCompare(b.id));
+}
+
+function populateSelectDropdowns() {
+  const cliSel = document.getElementById('filter-client');
+  const prevCli = cliSel.value;
+  cliSel.innerHTML = `<option value="">Todos los clientes (${CLIENT_STATS.length})</option>` +
+    CLIENT_STATS.map(c => `<option value="${c.id}">${c.id} · ${c.name}</option>`).join('');
+  cliSel.value = prevCli;
+
+  const conSel = document.getElementById('filter-contract');
+  const prevCon = conSel.value;
+  conSel.innerHTML = `<option value="">Todos los contratos</option>` +
+    Object.keys(SPECS).map(k => `<option value="${k}">${k} · ${SPECS[k].name}</option>`).join('');
+  conSel.value = prevCon;
+
+  const termCli = document.getElementById('term-client');
+  if (termCli && !termCli.options.length) {
+    termCli.innerHTML = CLIENT_STATS.map(c => `<option value="${c.id}">${c.id} · ${c.name}</option>`).join('');
+  }
+  const termCon = document.getElementById('term-contract');
+  if (termCon && !termCon.options.length) {
+    termCon.innerHTML = Object.keys(SPECS).map(k => `<option value="${k}">${k} (${SPECS[k].exch})</option>`).join('');
+  }
+}
+
+// =========================================================================
+// RENDERIZADO DEL CUADRO DE MANDO Y TABLA / TARJETAS DE TRADE BREAKS
+// =========================================================================
+function updateDashboardKPIs() {
+  const total = RAW_DATA.length;
+  const ionCount = RAW_DATA.filter(r => r[12] !== null).length;
+  const cmeCount = RAW_DATA.filter(r => r[16] !== null).length;
+  const matched = RAW_DATA.filter(r => r[4] === 'Matched').length;
+  const breaks = RAW_DATA.filter(r => r[4] !== 'Matched');
+  const openBreaks = breaks.filter(r => r[11] !== 'Resuelto - Ajustado').length;
+  const adjustedCount = breaks.length - openBreaks;
+  const grossExp = breaks.reduce((s, r) => s + r[7], 0);
+  const missingRows = breaks.filter(r => r[4] === 'Missing Record');
+  const onlyIon = missingRows.filter(r => r[16] === null).length;
+  const onlyCme = missingRows.filter(r => r[12] === null).length;
+  const qtyRows = breaks.filter(r => r[4] === 'Quantity Mismatch');
+  const prcRows = breaks.filter(r => r[4] === 'Price Break');
+  const feeRows = breaks.filter(r => r[4] === 'Fee Discrepancy');
+  const highRisk = breaks.filter(r => r[8] === 'Alto').length;
+  const matchRate = (total > 0 ? ((matched + adjustedCount) / total * 100) : 0).toFixed(1).replace('.', ',');
+  const totalMargin = CLIENT_STATS.reduce((s, c) => s + c.margin, 0);
+
+  document.getElementById('kpi-total-ops').textContent = total;
+  document.getElementById('kpi-ops-sub').textContent = `${ionCount} ION · ${cmeCount} Cámara CME`;
+  document.getElementById('kpi-match-rate').textContent = `${matchRate} %`;
+  document.getElementById('kpi-match-sub').textContent = `${matched} auto · ${adjustedCount} ajustadas`;
+  document.getElementById('kpi-breaks-count').textContent = openBreaks;
+  document.getElementById('kpi-breaks-open').textContent = `${openBreaks} pendientes de cierre`;
+  document.getElementById('badge-nav-breaks').textContent = openBreaks;
+  document.getElementById('kpi-gross-exp').textContent = `$${(grossExp / 1e6).toFixed(2).replace('.', ',')} M`;
+  document.getElementById('kpi-missing-count').textContent = missingRows.length;
+  document.getElementById('kpi-missing-sub').textContent = `${onlyIon} solo ION · ${onlyCme} solo CME`;
+  document.getElementById('kpi-high-risk').textContent = highRisk;
+  document.getElementById('sidebar-clients-count').textContent = `(${CLIENT_STATS.length})`;
+
+  const sampleMiss = missingRows[0] ? ` Incluye <span class="underline font-semibold">${missingRows[0][0]}</span> de ${missingRows[0][1]}.` : '';
+  document.getElementById('aviso-missing-text').innerHTML = `<strong class="text-[#1A241B]">Bloqueo CFTC Reg. 1.31:</strong> ${missingRows.length} operaciones huérfanas (${onlyIon} ION / ${onlyCme} CME).${sampleMiss}`;
+  const sampleQty = qtyRows.find(r => r[0] === 'OP-0186') || qtyRows[0];
+  const qtyExtra = sampleQty ? ` Caso <span class="underline font-semibold">${sampleQty[0]}</span> (${sampleQty[5]}).` : '';
+  document.getElementById('aviso-qty-text').innerHTML = `<strong class="text-[#1A241B]">Descuadre de lotes:</strong> ${qtyRows.length} Quantity Mismatch.${qtyExtra}`;
+  document.getElementById('aviso-price-text').innerHTML = `<strong class="text-[#1A241B]">Ajustes pendientes NFA 2-29:</strong> ${prcRows.length} Price Breaks y ${feeRows.length} Fee Discrepancies listos para asiento contable.`;
+  document.getElementById('aviso-clients-count').textContent = CLIENT_STATS.length;
+  document.getElementById('aviso-margin-total').textContent = `$${(totalMargin / 1e6).toFixed(2).replace('.', ',')}M`;
+}
+
+function renderContractChart() {
+  const container = document.getElementById('contract-bars-container');
+  const selectedCon = document.getElementById('filter-contract').value;
+  const stats = Object.keys(SPECS).map(con => {
+    const brks = RAW_DATA.filter(r => r[2] === con && r[4] !== 'Matched');
+    const gross = brks.reduce((s, r) => s + r[7], 0);
+    return { con, count: brks.length, gross };
+  }).sort((a, b) => b.gross - a.gross);
+
+  const maxGross = Math.max(...stats.map(s => s.gross), 1);
+  if (stats[0]) {
+    document.getElementById('chart-top-impact').innerHTML = `Mayor impacto: <strong class="text-[#1A241B]">${stats[0].con}</strong> (${fmtUSD(stats[0].gross)})`;
+  }
+
+  container.innerHTML = stats.map(s => {
+    const pct = Math.max(10, Math.round((s.gross / maxGross) * 100));
+    const isSel = selectedCon === s.con;
+    const dimmed = selectedCon && !isSel ? 'opacity-40' : 'opacity-100';
+    const barColor = isSel ? 'bg-[#3B5416] ring-2 ring-[#8CE043]' : 'bg-[#4E6E1E] hover:bg-[#3B5416]';
+    const shortVal = s.gross >= 1e6 ? `$${(s.gross / 1e6).toFixed(1)}M` : `$${Math.round(s.gross / 1e3)}k`;
+    return `
+      <button onclick="toggleContractBar('${s.con}')" class="flex flex-col items-center justify-end h-full group cursor-pointer ${dimmed}">
+        <span class="text-[10px] font-bold text-[#1A241B] font-mono-num mb-1">${shortVal}</span>
+        <div class="w-full max-w-[38px] rounded-t ${barColor} transition-all" style="height:${pct}%"></div>
+        <span class="text-[11px] font-bold text-[#1A241B] mt-1.5 font-mono-num">${s.con}</span>
+        <span class="text-[10px] text-[#5E695F]">${s.count} brk</span>
+      </button>
+    `;
+  }).join('');
+}
+
+function getFilteredBreaks() {
+  const qOp = document.getElementById('filter-op').value.trim().toUpperCase();
+  const qCli = document.getElementById('filter-client').value;
+  const qCon = document.getElementById('filter-contract').value;
+  const qRule = document.getElementById('filter-rule').value;
+  const qRisk = document.getElementById('filter-risk').value;
+  const qStat = document.getElementById('filter-status').value;
+  const gSearch = document.getElementById('global-search-input').value.trim().toUpperCase();
+
+  return RAW_DATA.filter(r => {
+    if (r[4] === 'Matched') return false;
+    if (qOp && !r[0].includes(qOp)) return false;
+    if (qCli && r[1] !== qCli) return false;
+    if (qCon && r[2] !== qCon) return false;
+    if (qRule && r[4] !== qRule) return false;
+    if (qRisk && r[8] !== qRisk) return false;
+    if (qStat && r[11] !== qStat) return false;
+    if (gSearch && !(r[0].includes(gSearch) || r[1].includes(gSearch) || r[2].includes(gSearch) || r[4].toUpperCase().includes(gSearch))) return false;
+    return true;
+  });
+}
+
+function ruleBadgeHTML(rule) {
+  const styles = {
+    'Missing Record': 'bg-red-50 text-red-700 border-red-200',
+    'Quantity Mismatch': 'bg-amber-50 text-amber-800 border-amber-200',
+    'Price Break': 'bg-blue-50 text-blue-700 border-blue-200',
+    'Fee Discrepancy': 'bg-purple-50 text-purple-700 border-purple-200'
+  };
+  return `<span class="px-2 py-0.5 rounded border text-[10px] font-bold whitespace-nowrap ${styles[rule] || 'bg-gray-100 text-gray-700'}">${rule}</span>`;
+}
+
+function riskBadgeHTML(risk) {
+  const styles = {
+    'Alto': 'bg-red-100 text-red-800',
+    'Medio': 'bg-amber-100 text-amber-800',
+    'Bajo': 'bg-emerald-100 text-emerald-800'
+  };
+  return `<span class="px-1.5 py-0.5 rounded text-[10px] font-bold ${styles[risk] || 'bg-gray-100'}">${risk}</span>`;
+}
+
+function renderBreaksTable() {
+  const filtered = getFilteredBreaks();
+  const totalBreaks = RAW_DATA.filter(r => r[4] !== 'Matched').length;
+  const visible = filtered.slice(0, currentPageSize);
+  const filteredGross = filtered.reduce((s, r) => s + r[7], 0);
+
+  document.getElementById('breaks-count-pill').textContent = `Mostrando ${visible.length} de ${filtered.length} breaks (Total: ${totalBreaks})`;
+  document.getElementById('filtered-gross-label').textContent = fmtUSD(filteredGross);
+
+  const tbody = document.getElementById('breaks-tbody');
+  const cards = document.getElementById('breaks-mobile-cards');
+
+  if (visible.length === 0) {
+    const emptyMsg = `<div class="p-8 text-center text-xs text-[#5E695F]">No hay Trade Breaks que coincidan con los filtros seleccionados.</div>`;
+    tbody.innerHTML = `<tr><td colspan="9">${emptyMsg}</td></tr>`;
+    cards.innerHTML = emptyMsg;
+    return;
+  }
+
+  const statuses = ['Abierto', 'En investigación', 'Escalado a Cámara', 'Resuelto - Ajustado'];
+
+  tbody.innerHTML = visible.map(r => {
+    const netColor = r[6] > 0 ? 'text-[#3B5416]' : (r[6] < 0 ? 'text-red-700' : 'text-[#1A241B]');
+    return `
+      <tr class="hover:bg-[#F7FAF3] transition">
+        <td class="py-2.5 px-3 font-bold font-mono-num text-[#1A241B]">
+          <button onclick="openAuditModal('${r[0]}')" class="underline hover:text-[#4E6E1E] cursor-pointer">${r[0]}</button>
+        </td>
+        <td class="py-2.5 px-3 font-mono-num text-[#374138]">${r[1]}</td>
+        <td class="py-2.5 px-3 font-bold font-mono-num text-[#1A241B]">${r[2]}</td>
+        <td class="py-2.5 px-3">${ruleBadgeHTML(r[4])}</td>
+        <td class="py-2.5 px-3 text-[#374138] font-medium">${r[5]}</td>
+        <td class="py-2.5 px-3 text-right font-bold font-mono-num ${netColor}">${fmtUSD(r[6], true)}</td>
+        <td class="py-2.5 px-3">${riskBadgeHTML(r[8])} <span class="text-[10px] text-[#5E695F] ml-1">${r[9]}</span></td>
+        <td class="py-2.5 px-3">
+          <select onchange="updateBreakStatus('${r[0]}', this.value)" class="px-2 py-1 text-[11px] rounded border border-[#DCE0D8] bg-white">
+            ${statuses.map(st => `<option value="${st}" ${r[11] === st ? 'selected' : ''}>${st}</option>`).join('')}
+          </select>
+        </td>
+        <td class="py-2.5 px-3 text-right">
+          <button onclick="openAuditModal('${r[0]}')" class="px-2.5 py-1 rounded bg-[#EBF2DF] hover:bg-[#DCE8C8] text-[#3B5416] font-semibold text-[11px] cursor-pointer">Auditar</button>
+        </td>
+      </tr>
+    `;
+  }).join('');
+
+  cards.innerHTML = visible.map(r => {
+    const netColor = r[6] > 0 ? 'text-[#3B5416]' : (r[6] < 0 ? 'text-red-700' : 'text-[#1A241B]');
+    return `
+      <div class="p-3.5 space-y-2 bg-white">
+        <div class="flex items-center justify-between gap-2">
+          <div class="flex items-center gap-2">
+            <button onclick="openAuditModal('${r[0]}')" class="text-xs font-extrabold font-mono-num underline text-[#1A241B]">${r[0]}</button>
+            <span class="text-xs font-mono-num text-[#5E695F]">${r[1]}</span>
+            <span class="px-1.5 py-0.5 rounded bg-[#F3F5F2] text-[11px] font-bold font-mono-num">${r[2]}</span>
+          </div>
+          ${riskBadgeHTML(r[8])}
+        </div>
+        <div class="flex items-center justify-between gap-2">
+          ${ruleBadgeHTML(r[4])}
+          <span class="text-xs font-extrabold font-mono-num ${netColor}">${fmtUSD(r[6], true)}</span>
+        </div>
+        <div class="text-xs text-[#374138] bg-[#F8F9F7] px-2.5 py-1.5 rounded border border-[#EAECE8]">${r[5]}</div>
+        <div class="flex items-center justify-between gap-2 pt-1">
+          <select onchange="updateBreakStatus('${r[0]}', this.value)" class="flex-1 px-2 py-1.5 text-xs rounded border border-[#DCE0D8] bg-white">
+            ${statuses.map(st => `<option value="${st}" ${r[11] === st ? 'selected' : ''}>${st}</option>`).join('')}
+          </select>
+          <button onclick="openAuditModal('${r[0]}')" class="px-3 py-1.5 rounded bg-[#4E6E1E] text-white font-semibold text-xs cursor-pointer">Auditar</button>
+        </div>
+      </div>
+    `;
+  }).join('');
+}
+
+// =========================================================================
+// VISTAS SECUNDARIAS (MÓDULOS 2 AL 9)
+// =========================================================================
+function renderSecondaryViews() {
+  // Vista 2: Contratos
+  document.getElementById('contracts-grid').innerHTML = Object.entries(SPECS).map(([ticker, s]) => {
+    const opsCount = RAW_DATA.filter(r => r[2] === ticker).length;
+    const brkCount = RAW_DATA.filter(r => r[2] === ticker && r[4] !== 'Matched').length;
+    return `
+      <div class="panel-card rounded-lg p-4 space-y-2 text-xs">
+        <div class="flex items-center justify-between">
+          <span class="text-sm font-extrabold font-mono-num text-[#1A241B]">${ticker}</span>
+          <span class="px-2 py-0.5 rounded bg-[#EBF2DF] text-[#3B5416] text-[10px] font-bold">${s.exch}</span>
+        </div>
+        <div class="font-semibold text-[#374138]">${s.name}</div>
+        <div class="pt-2 border-t border-[#EAECE8] space-y-1 text-[11px] text-[#5E695F]">
+          <div class="flex justify-between"><span>Multiplicador:</span><strong class="text-[#1A241B] font-mono-num">$${s.mult} / pt</strong></div>
+          <div class="flex justify-between"><span>Tamaño contrato:</span><strong class="text-[#1A241B]">${s.unit}</strong></div>
+          <div class="flex justify-between"><span>Margen inicial CME:</span><strong class="text-[#1A241B] font-mono-num">${fmtUSD(s.margin)}</strong></div>
+          <div class="flex justify-between"><span>Operaciones / Breaks:</span><strong class="text-[#1A241B] font-mono-num">${opsCount} / <span class="text-red-700">${brkCount}</span></strong></div>
+        </div>
+      </div>
+    `;
+  }).join('');
+
+  // Vista 3: Clientes
+  document.getElementById('clients-tbody').innerHTML = CLIENT_STATS.map(c => `
+    <tr class="hover:bg-[#F7FAF3]">
+      <td class="py-2.5 px-3.5 font-bold font-mono-num">${c.id}</td>
+      <td class="py-2.5 px-3.5 font-semibold text-[#1A241B]">${c.name}</td>
+      <td class="py-2.5 px-3.5 text-[#5E695F]">${c.segment}</td>
+      <td class="py-2.5 px-3.5 text-right font-mono-num">${c.ops}</td>
+      <td class="py-2.5 px-3.5 text-right font-bold font-mono-num ${c.breaks > 0 ? 'text-red-700' : 'text-[#4E6E1E]'}">${c.breaks}</td>
+      <td class="py-2.5 px-3.5 text-right font-mono-num">${fmtUSD(c.margin)}</td>
+      <td class="py-2.5 px-3.5 text-right">
+        <button onclick="filterByClientAndGo('${c.id}')" class="px-2.5 py-1 rounded bg-[#EBF2DF] text-[#3B5416] font-semibold text-[11px] cursor-pointer">Ver breaks</button>
+      </td>
+    </tr>
+  `).join('');
+
+  // Vista 5: Posiciones
+  document.getElementById('positions-tbody').innerHTML = Object.entries(SPECS).map(([ticker, s]) => {
+    const rows = RAW_DATA.filter(r => r[2] === ticker);
+    const ionLots = rows.reduce((a, r) => a + (r[12] || 0), 0);
+    const cmeLots = rows.reduce((a, r) => a + (r[16] || 0), 0);
+    const diffLots = ionLots - cmeLots;
+    const notional = ionLots * s.refPrice * s.mult;
+    return `
+      <tr class="hover:bg-[#F7FAF3]">
+        <td class="py-2.5 px-3.5 font-bold font-mono-num">${ticker}</td>
+        <td class="py-2.5 px-3.5">${s.name}</td>
+        <td class="py-2.5 px-3.5 font-mono-num">${s.fnd}</td>
+        <td class="py-2.5 px-3.5 text-right font-mono-num">${ionLots}</td>
+        <td class="py-2.5 px-3.5 text-right font-mono-num">${cmeLots}</td>
+        <td class="py-2.5 px-3.5 text-right font-bold font-mono-num ${diffLots !== 0 ? 'text-red-700' : 'text-[#4E6E1E]'}">${diffLots > 0 ? '+' : ''}${diffLots}</td>
+        <td class="py-2.5 px-3.5 text-right font-mono-num">${fmtUSD(notional)}</td>
+      </tr>
+    `;
+  }).join('');
+
+  // Vista 6: Confirmaciones
+  const blockedClients = CLIENT_STATS.filter(c => c.breaks > 0).length;
+  const cleanClients = CLIENT_STATS.length - blockedClients;
+  document.getElementById('confirmations-grid').innerHTML = `
+    <div class="panel-card rounded-lg p-4">
+      <div class="text-[10px] font-bold uppercase text-[#5E695F]">Confirmaciones Emitidas (CFTC 1.33)</div>
+      <div class="text-2xl font-extrabold text-[#4E6E1E] mt-1 font-mono-num">${cleanClients} cuentas</div>
+      <p class="text-xs text-[#5E695F] mt-1">100% conciliadas sin discrepancias pendientes.</p>
+    </div>
+    <div class="panel-card rounded-lg p-4">
+      <div class="text-[10px] font-bold uppercase text-[#5E695F]">Retenidas por Revisión de Break</div>
+      <div class="text-2xl font-extrabold text-amber-700 mt-1 font-mono-num">${blockedClients} cuentas</div>
+      <p class="text-xs text-[#5E695F] mt-1">Requieren visto bueno del analista de Clearing antes de despacho.</p>
+    </div>
+    <div class="panel-card rounded-lg p-4">
+      <div class="text-[10px] font-bold uppercase text-[#5E695F]">SLA Corte Operativo</div>
+      <div class="text-2xl font-extrabold text-[#1A241B] mt-1 font-mono-num">17:30 CST</div>
+      <p class="text-xs text-[#5E695F] mt-1">Horario límite de conciliación diaria Inver Grove Heights.</p>
+    </div>
+  `;
+
+  // Vista 7: Liquidaciones y Margen
+  document.getElementById('settlements-tbody').innerHTML = CLIENT_STATS.slice(0, 25).map(c => `
+    <tr class="hover:bg-[#F7FAF3]">
+      <td class="py-2.5 px-3.5 font-bold font-mono-num">${c.id}</td>
+      <td class="py-2.5 px-3.5">${c.name}</td>
+      <td class="py-2.5 px-3.5 text-right font-mono-num">${c.lots}</td>
+      <td class="py-2.5 px-3.5 text-right font-mono-num">${fmtUSD(c.margin)}</td>
+      <td class="py-2.5 px-3.5 text-right font-mono-num ${c.breakGross > 0 ? 'text-red-700 font-semibold' : ''}">${fmtUSD(c.breakGross)}</td>
+      <td class="py-2.5 px-3.5">
+        <span class="px-2 py-0.5 rounded text-[10px] font-bold ${c.breakGross > 25000 ? 'bg-amber-100 text-amber-800' : 'bg-emerald-100 text-emerald-800'}">
+          ${c.breakGross > 25000 ? 'Revisión Variation Margin' : 'Margen Cubierto'}
+        </span>
+      </td>
+    </tr>
+  `).join('');
+
+  // Vista 8: Costes y Tarifas
+  const totalIonFees = RAW_DATA.reduce((s, r) => s + (r[14] || 0), 0);
+  const totalCmeFees = RAW_DATA.reduce((s, r) => s + (r[18] || 0), 0);
+  const feeBreaks = RAW_DATA.filter(r => r[4] === 'Fee Discrepancy');
+  document.getElementById('costs-summary').innerHTML = `
+    <div class="panel-card rounded-lg p-4">
+      <div class="text-[10px] font-bold uppercase text-[#5E695F]">Comisiones Registradas ION</div>
+      <div class="text-xl font-extrabold text-[#1A241B] mt-1 font-mono-num">${fmtUSD(totalIonFees)}</div>
+    </div>
+    <div class="panel-card rounded-lg p-4">
+      <div class="text-[10px] font-bold uppercase text-[#5E695F]">Cargos Liquidados Cámara CME</div>
+      <div class="text-xl font-extrabold text-[#1A241B] mt-1 font-mono-num">${fmtUSD(totalCmeFees)}</div>
+    </div>
+    <div class="panel-card rounded-lg p-4">
+      <div class="text-[10px] font-bold uppercase text-[#5E695F]">Diferencia Neta (${feeBreaks.length} Fee Breaks)</div>
+      <div class="text-xl font-extrabold text-purple-700 mt-1 font-mono-num">${fmtUSD(totalIonFees - totalCmeFees, true)}</div>
+    </div>
+  `;
+
+  renderTraceabilityView();
+  recalcTerminal();
+}
+
+function renderTraceabilityView() {
+  const box = document.getElementById('audit-log-list');
+  if (!box) return;
+  box.innerHTML = AUDIT_LOGS.map(l => `
+    <div class="p-2.5 rounded bg-[#F8F9F7] border border-[#EAECE8] flex flex-col sm:flex-row sm:items-center justify-between gap-1">
+      <div><strong class="text-[#1A241B]">[${l.actor}]</strong> <span class="text-[#374138]">${l.action}</span></div>
+      <span class="text-[11px] font-mono-num text-[#5E695F]">${l.ts}</span>
+    </div>
+  `).join('');
+}
+
+// =========================================================================
+// ACCIONES INTERACTIVAS, MODALES Y TERMINAL
+// =========================================================================
+function openMobileSidebar() {
+  document.getElementById('app-sidebar').classList.remove('-translate-x-full');
+  document.getElementById('mobile-sidebar-backdrop').classList.remove('hidden');
+}
+
+function closeMobileSidebar() {
+  document.getElementById('app-sidebar').classList.add('-translate-x-full');
+  document.getElementById('mobile-sidebar-backdrop').classList.add('hidden');
+}
+
+function toggleMobileFilters() {
+  document.getElementById('filters-grid').classList.toggle('hidden');
+}
+
+function switchView(viewName) {
+  closeMobileSidebar();
+  const names = {
+    dashboard: 'Cuadro de mando',
+    contracts: 'Contratos y Specs',
+    clients: 'Clientes y Cuentas',
+    intake: 'Captura ION / CME',
+    positions: 'Posiciones y Vencimientos',
+    confirmations: 'Confirmaciones y Facturas',
+    settlements: 'Liquidaciones y Margen',
+    costs: 'Costes y Tarifas Clearing',
+    traceability: 'Trazabilidad CFTC / NFA'
+  };
+  Object.keys(names).forEach(v => {
+    document.getElementById(`view-${v}`).classList.toggle('hidden', v !== viewName);
+    const btn = document.getElementById(`nav-${v}`);
+    if (btn) btn.classList.toggle('nav-active', v === viewName);
+  });
+  document.getElementById('topbar-breadcrumb').textContent = names[viewName] || 'Cuadro de mando';
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+function scrollToBreaksOnMobile() {
+  if (window.innerWidth < 768) {
+    const el = document.getElementById('breaks-tray-section');
+    if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }
+}
+
+function setActiveKpiCard(cardId) {
+  ['ALL', 'MATCH', 'BREAKS', 'HIGH', 'MISSING', 'ALERTS'].forEach(k => {
+    const el = document.getElementById(`kpi-card-${k}`);
+    if (el) el.classList.toggle('kpi-card-active', `kpi-card-${k}` === cardId);
+  });
+}
+
+function resetFilterInputsOnly() {
+  document.getElementById('filter-op').value = '';
+  document.getElementById('filter-client').value = '';
+  document.getElementById('filter-contract').value = '';
+  document.getElementById('filter-rule').value = '';
+  document.getElementById('filter-risk').value = '';
+  document.getElementById('filter-status').value = '';
+  document.getElementById('global-search-input').value = '';
+  document.getElementById('chart-selected-badge').textContent = '8 contratos activos';
+}
+
+function resetAllFilters() {
+  resetFilterInputsOnly();
+  setActiveKpiCard('kpi-card-MATCH');
+  renderContractChart();
+  renderBreaksTable();
+  showToast('Filtros restablecidos.');
+}
+
+function applyKpiFilter(type, fromTap = false) {
+  switchView('dashboard');
+  resetFilterInputsOnly();
+  if (type === 'ALL' || type === 'MATCH') {
+    setActiveKpiCard(type === 'ALL' ? 'kpi-card-ALL' : 'kpi-card-MATCH');
+  } else if (type === 'BREAKS') {
+    document.getElementById('filter-status').value = 'Abierto';
+    setActiveKpiCard('kpi-card-BREAKS');
+  } else if (type === 'HIGH' || type === 'ALERTS') {
+    document.getElementById('filter-risk').value = 'Alto';
+    setActiveKpiCard(type === 'HIGH' ? 'kpi-card-HIGH' : 'kpi-card-ALERTS');
+  } else if (type === 'MISSING') {
+    document.getElementById('filter-rule').value = 'Missing Record';
+    setActiveKpiCard('kpi-card-MISSING');
+  }
+  renderContractChart();
+  renderBreaksTable();
+  if (fromTap) scrollToBreaksOnMobile();
+}
+
+function applyAvisoFilter(ruleName) {
+  resetFilterInputsOnly();
+  document.getElementById('filter-rule').value = ruleName;
+  renderContractChart();
+  renderBreaksTable();
+  showToast(`Filtrando bandeja por: ${ruleName}`);
+  scrollToBreaksOnMobile();
+}
+
+function toggleContractBar(con) {
+  const sel = document.getElementById('filter-contract');
+  sel.value = sel.value === con ? '' : con;
+  onContractSelectChange();
+  scrollToBreaksOnMobile();
+}
+
+function onContractSelectChange() {
+  const val = document.getElementById('filter-contract').value;
+  document.getElementById('chart-selected-badge').textContent = val ? `Filtrado: ${val}` : '8 contratos activos';
+  renderContractChart();
+  renderBreaksTable();
+}
+
+function handleGlobalSearch() {
+  switchView('dashboard');
+  renderBreaksTable();
+}
+
+function filterByClientAndGo(cliId) {
+  switchView('dashboard');
+  resetFilterInputsOnly();
+  document.getElementById('filter-client').value = cliId;
+  renderBreaksTable();
+}
+
+function setPageSize(sz) {
+  currentPageSize = sz;
+  [['pg-15', 15], ['pg-30', 30], ['pg-all', 9999]].forEach(([id, val]) => {
+    const b = document.getElementById(id);
+    if (!b) return;
+    b.className = val === sz
+      ? 'px-2.5 py-1 rounded border border-[#4E6E1E] bg-[#EBF2DF] text-[#3B5416] font-semibold cursor-pointer'
+      : 'px-2.5 py-1 rounded border border-[#DCE0D8] bg-white hover:bg-gray-50 cursor-pointer';
+  });
+  renderBreaksTable();
+}
+
+function updateBreakStatus(opId, newStatus) {
+  const row = RAW_DATA.find(r => r[0] === opId);
+  if (!row) return;
+  row[11] = newStatus;
+  addAuditLog('Futures Analyst', `Operación ${opId} actualizada a estado "${newStatus}".`);
+  updateDashboardKPIs();
+  renderBreaksTable();
+  showToast(`${opId} marcada como "${newStatus}".`);
+}
+
+function openAuditModal(opId) {
+  const r = RAW_DATA.find(x => x[0] === opId) || RAW_DATA.find(x => x[4] !== 'Matched');
+  if (!r) return;
+  const spec = SPECS[r[2]] || { name: r[2], exch: 'CME', mult: r[3] };
+  document.getElementById('modal-op-rule').textContent = `${r[4]} · Riesgo ${r[8]}`;
+  document.getElementById('modal-op-title').textContent = `Inspección Forense ${r[0]} · Cuenta ${r[1]}`;
+
+  const ionSide = r[12] !== null
+    ? `<div class="space-y-1 font-mono-num">
+         <div>Lotes: <strong>${r[12]} cts</strong></div>
+         <div>Precio: <strong>${r[13]}</strong></div>
+         <div>Comisión: <strong>$${Number(r[14]).toFixed(2)}</strong></div>
+         <div>Estado: <strong>${r[15]}</strong></div>
+       </div>`
+    : `<div class="text-red-700 font-bold">NO REGISTRADA EN ION BACK OFFICE</div>`;
+
+  const cmeSide = r[16] !== null
+    ? `<div class="space-y-1 font-mono-num">
+         <div>Lotes: <strong>${r[16]} cts</strong></div>
+         <div>Precio: <strong>${r[17]}</strong></div>
+         <div>Comisión: <strong>$${Number(r[18]).toFixed(2)}</strong></div>
+         <div>Estado: <strong>${r[19]}</strong></div>
+       </div>`
+    : `<div class="text-red-700 font-bold">NO REPORTADA POR CÁMARA CME</div>`;
+
+  document.getElementById('audit-modal-body').innerHTML = `
+    <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5 p-3 rounded-lg bg-[#F8F9F7] border border-[#EAECE8]">
+      <div><span class="text-[#5E695F] block text-[10px] uppercase font-bold">Contrato</span><strong class="font-mono-num">${r[2]} · ${spec.name}</strong></div>
+      <div><span class="text-[#5E695F] block text-[10px] uppercase font-bold">Multiplicador</span><strong class="font-mono-num">$${r[3]} / punto (${spec.exch})</strong></div>
+      <div><span class="text-[#5E695F] block text-[10px] uppercase font-bold">Normativa Aplicable</span><strong>${r[9]}</strong></div>
+    </div>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+      <div class="p-3.5 rounded-lg border border-[#DCE0D8] bg-white">
+        <div class="text-[10px] font-bold uppercase text-[#4E6E1E] mb-2">1. Sistema Interno · ION Back Office</div>
+        ${ionSide}
+      </div>
+      <div class="p-3.5 rounded-lg border border-[#DCE0D8] bg-white">
+        <div class="text-[10px] font-bold uppercase text-blue-800 mb-2">2. Cámara de Compensación · CME Clearing</div>
+        ${cmeSide}
+      </div>
+    </div>
+
+    <div class="p-3.5 rounded-lg bg-red-50/70 border border-red-200 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+      <div>
+        <div class="text-[10px] font-bold uppercase text-red-800">Diagnóstico de Discrepancia</div>
+        <div class="font-bold text-[#1A241B] mt-0.5">${r[5]} · Estado actual: ${r[11]}</div>
+      </div>
+      <div class="text-left sm:text-right">
+        <div class="text-[10px] font-bold uppercase text-red-800">Impacto Financiero Neto</div>
+        <div class="text-base font-extrabold font-mono-num ${r[6] >= 0 ? 'text-[#3B5416]' : 'text-red-700'}">${fmtUSD(r[6], true)}</div>
+      </div>
+    </div>
+  `;
+
+  document.getElementById('btn-modal-investigate').onclick = () => {
+    updateBreakStatus(r[0], 'En investigación');
+    closeAuditModal();
+  };
+  document.getElementById('btn-modal-resolve').onclick = () => {
+    updateBreakStatus(r[0], 'Resuelto - Ajustado');
+    closeAuditModal();
+  };
+
+  document.getElementById('audit-modal').classList.remove('hidden');
+}
+
+function closeAuditModal() {
+  document.getElementById('audit-modal').classList.add('hidden');
+}
+
+function openAiModal() {
+  runAiPrompt('resumen');
+  document.getElementById('ai-modal').classList.remove('hidden');
+}
+
+function closeAiModal() {
+  document.getElementById('ai-modal').classList.add('hidden');
+}
+
+function runAiPrompt(mode) {
+  const breaks = RAW_DATA.filter(r => r[4] !== 'Matched');
+  const openBreaks = breaks.filter(r => r[11] !== 'Resuelto - Ajustado');
+  const gross = breaks.reduce((s, r) => s + r[7], 0);
+  const box = document.getElementById('ai-response-box');
+
+  if (mode === 'missing') {
+    const miss = breaks.filter(r => r[4] === 'Missing Record').slice(0, 6);
+    box.innerHTML = `
+      <div class="font-bold text-[#3B5416]">Prioridad Regulatoria CFTC Reg. 1.31 — Missing Records (${miss.length} principales):</div>
+      <ul class="list-disc pl-4 space-y-1">
+        ${miss.map(m => `<li><strong>${m[0]}</strong> (${m[1]} · ${m[2]}): ${m[5]} — Exposición: <strong>${fmtUSD(m[7])}</strong></li>`).join('')}
+      </ul>
+      <div class="text-[11px] text-[#5E695F] pt-1">Recomendación: Verificar colas FIX/Give-Up en CME FEC antes del corte de las 17:30 CST.</div>
+    `;
+  } else if (mode === 'top5') {
+    const top5 = [...breaks].sort((a, b) => b[7] - a[7]).slice(0, 5);
+    box.innerHTML = `
+      <div class="font-bold text-[#3B5416]">Top 5 Trade Breaks por Exposición Bruta en USD:</div>
+      <ol class="list-decimal pl-4 space-y-1">
+        ${top5.map(t => `<li><strong>${t[0]}</strong> (${t[2]} · ${t[4]}): <strong>${fmtUSD(t[7])}</strong> — ${t[5]}</li>`).join('')}
+      </ol>
+    `;
+  } else {
+    box.innerHTML = `
+      <div class="font-bold text-[#3B5416]">Diagnóstico Ejecutivo de Conciliación Diaria:</div>
+      <p>Se procesaron <strong>${RAW_DATA.length} operaciones</strong> consolidadas entre ION Back Office y CME Clearing, logrando una tasa de conciliación de <strong>${document.getElementById('kpi-match-rate').textContent}</strong>.</p>
+      <p>Quedan <strong>${openBreaks.length} Trade Breaks abiertos</strong> con una exposición bruta acumulada de <strong>${fmtUSD(gross)}</strong>. Los contratos de energía y granos concentran la mayor variación nocional.</p>
+    `;
+  }
+}
+
+function onTermContractChange() {
+  const con = document.getElementById('term-contract').value;
+  if (SPECS[con]) document.getElementById('term-prc').value = SPECS[con].refPrice;
+  recalcTerminal();
+}
+
+function recalcTerminal() {
+  const conEl = document.getElementById('term-contract');
+  if (!conEl || !conEl.value) return;
+  const con = conEl.value;
+  const spec = SPECS[con];
+  const qty = Math.max(1, parseLocaleNumber(document.getElementById('term-qty').value));
+  const prc = Math.max(0.01, parseLocaleNumber(document.getElementById('term-prc').value));
+  const notional = qty * prc * spec.mult;
+  const margin = qty * spec.margin;
+  const fees = qty * 1.85;
+
+  document.getElementById('term-preview-box').innerHTML = `
+    <div class="p-3 rounded bg-[#F8F9F7] border border-[#EAECE8]">
+      <div class="text-[10px] font-bold uppercase text-[#5E695F]">Multiplicador</div>
+      <div class="text-sm font-bold font-mono-num mt-0.5">$${spec.mult}</div>
+    </div>
+    <div class="p-3 rounded bg-[#F8F9F7] border border-[#EAECE8]">
+      <div class="text-[10px] font-bold uppercase text-[#5E695F]">Valor Nocional</div>
+      <div class="text-sm font-bold font-mono-num mt-0.5">${fmtUSD(notional)}</div>
+    </div>
+    <div class="p-3 rounded bg-[#F8F9F7] border border-[#EAECE8]">
+      <div class="text-[10px] font-bold uppercase text-[#5E695F]">Margen Inicial CME</div>
+      <div class="text-sm font-bold font-mono-num mt-0.5">${fmtUSD(margin)}</div>
+    </div>
+    <div class="p-3 rounded bg-[#F8F9F7] border border-[#EAECE8]">
+      <div class="text-[10px] font-bold uppercase text-[#5E695F]">Clearing Fee Est.</div>
+      <div class="text-sm font-bold font-mono-num mt-0.5">${fmtUSD(fees)}</div>
+    </div>
+  `;
+}
+
+function injectSimulatedTrade(withBreak) {
+  const cli = document.getElementById('term-client').value || 'CLI-1001';
+  const con = document.getElementById('term-contract').value || 'ZCH27';
+  const spec = SPECS[con];
+  const qty = Math.max(1, parseLocaleNumber(document.getElementById('term-qty').value));
+  const prc = Math.max(0.01, parseLocaleNumber(document.getElementById('term-prc').value));
+  const com = Number((qty * 1.85).toFixed(2));
+  const nextId = `OP-${String(RAW_DATA.length + 1).padStart(4, '0')}`;
+  const cmeQty = withBreak ? Math.max(1, qty - 2) : qty;
+  const neto = withBreak ? Number(((qty - cmeQty) * prc * spec.mult).toFixed(2)) : 0;
+  const bruto = Math.abs(neto);
+  const regla = withBreak ? 'Quantity Mismatch' : 'Matched';
+  const diff = withBreak ? `Cant: ${qty} vs ${cmeQty} (+${qty - cmeQty} cts)` : 'Sin diferencia';
+  const riesgo = !withBreak ? 'Nulo' : (bruto >= 5000 ? 'Alto' : 'Medio');
+  const norma = !withBreak ? 'Conciliado' : 'CFTC Reg. 1.31 / NFA 2-10';
+
+  RAW_DATA.unshift([
+    nextId, cli, con, spec.mult, regla, diff, neto, bruto, riesgo, norma,
+    new Date().toTimeString().slice(0, 5), withBreak ? 'Abierto' : 'Conciliado',
+    qty, prc, com, 'Ejecutada', cmeQty, prc, com, 'Ejecutada'
+  ]);
+
+  rebuildClientStats();
+  refreshEntireUI();
+  addAuditLog('Gateway Pre-Clearing', `Inyectada operación ${nextId} (${con} · ${regla}).`);
+  document.getElementById('term-feedback').textContent = `Operación ${nextId} registrada (${regla}). Impacto: ${fmtUSD(neto, true)}.`;
+  showToast(`Operación ${nextId} inyectada (${regla}).`);
+}
+
+async function runReconciliation() {
+  const { ionUrl, cmeUrl } = getConfiguredUrls();
+  if (ionUrl && cmeUrl) {
+    sheetsCountdown = 60;
+    await fetchAndSyncSheets(false);
+  } else {
+    updateClock();
+    refreshEntireUI();
+    showToast(`Cruce local ION vs. CME ejecutado: ${RAW_DATA.length} operaciones verificadas.`);
+  }
+}
+
+function exportFilteredCSV() {
+  const rows = getFilteredBreaks();
+  const header = ['ID_Operacion', 'Cuenta_Cliente', 'Contrato', 'Regla_Break', 'Detalle_Diferencia', 'Impacto_Neto_USD', 'Exposicion_Bruta_USD', 'Riesgo', 'Norma', 'Estado_Resolucion'];
+  const csv = [
+    header.join(','),
+    ...rows.map(r => [r[0], r[1], r[2], `"${r[4]}"`, `"${r[5]}"`, r[6], r[7], r[8], `"${r[9]}"`, `"${r[11]}"`].join(','))
+  ].join('\n');
+
+  const blob = new Blob([csv], { type: 'text/csv;charset=utf-8;' });
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = `CHS_Trade_Breaks_Audit_${new Date().toISOString().slice(0, 10)}.csv`;
+  document.body.appendChild(a);
+  a.click();
+  a.remove();
+  showToast(`Exportados ${rows.length} Trade Breaks a CSV.`);
+}
+
+let toastTimer = null;
+function showToast(msg) {
+  const box = document.getElementById('toast-box');
+  document.getElementById('toast-msg').textContent = msg;
+  box.classList.remove('hidden');
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => box.classList.add('hidden'), 4200);
+}
+
+function refreshEntireUI() {
+  populateSelectDropdowns();
+  updateDashboardKPIs();
+  renderContractChart();
+  renderBreaksTable();
+  renderSecondaryViews();
+}
+
+// =========================================================================
+// INICIALIZACIÓN
+// =========================================================================
+updateClock();
+rebuildClientStats();
+refreshEntireUI();
+
+const initUrls = getConfiguredUrls();
+if (initUrls.ionUrl && initUrls.cmeUrl) {
+  document.getElementById('sheets-btn-label').textContent = 'Sincronizando...';
+  fetchAndSyncSheets(false).then(ok => {
+    if (ok) {
+      document.getElementById('sheets-btn-label').textContent = 'Sheets Live (60s)';
+      startSheetsAutoSyncLoop();
+    }
+  });
+}
+</script></body></html>
